@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-11-28T07:44:48.477Z",
+      "lastUpdated": "2026-11-28T19:59:12.970Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-28T07:44:48.931Z",
+      "lastUpdated": "2026-11-28T19:59:13.726Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -519,6 +519,22 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_97e4f63875",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Winners and losers of Black Friday 2026",
+          "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
+          "postedAt": "2026-11-28T18:26:00.000Z"
+        },
+        {
+          "id": "om_c68e81568b",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "For Macy’s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
+          "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
+          "postedAt": "2026-11-28T06:00:00.000Z"
+        },
         {
           "id": "om_0626e881b0",
           "source": "Wired",
@@ -616,14 +632,6 @@
           "postedAt": "2026-11-25T15:46:00.000Z"
         },
         {
-          "id": "om_f5ef2a3586",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Todoist confirms 6% of customers’ details were stolen in data breach",
-          "url": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
-          "postedAt": "2026-11-25T14:20:28.000Z"
-        },
-        {
           "id": "om_324d99a687",
           "source": "Retail Dive",
           "lang": "en",
@@ -670,18 +678,10 @@
           "title": "Target’s New AI Assistant Is Just For Browsing, For Now",
           "url": "https://www.adweek.com/commerce/targets-new-ai-assistant-is-just-for-browsing-for-now/",
           "postedAt": "2026-11-25T12:50:33.000Z"
-        },
-        {
-          "id": "om_736e9da8ee",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "How Hundy landed on the ‘Hexed’ red carpet",
-          "url": "https://www.marketingbrew.com/stories/hundy-disney-hexed-red-carpet-brand-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-11-25T10:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-28T07:44:49.592Z",
+      "lastUpdated": "2026-11-28T19:59:14.753Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
