@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-11-29T07:23:13.166Z",
+      "lastUpdated": "2026-11-29T20:29:00.079Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_ac63da5907",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "Coding is solved—now what do we do? | Simon Willison",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "postedAt": "2026-11-29T13:31:32.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_f9d2d13501",
           "source": "Lenny's Podcast",
@@ -363,14 +371,6 @@
           "postedAt": "2026-11-16T13:04:09.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_5f5faf4419",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
-          "url": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
-          "postedAt": "2026-11-15T13:31:28.000Z"
-        },
-        {
           "id": "en_pod_lex_fridman_podcast_54e95485ee",
           "source": "Lex Fridman Podcast",
           "platform": "podcast",
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-29T07:23:14.169Z",
+      "lastUpdated": "2026-11-29T20:29:01.117Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -584,14 +584,6 @@
           "postedAt": "2026-11-25T19:00:00.000Z"
         },
         {
-          "id": "om_8f62a618cd",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-          "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-          "postedAt": "2026-11-25T18:49:52.000Z"
-        },
-        {
           "id": "om_2791321067",
           "source": "Retail Dive",
           "lang": "en",
@@ -678,10 +670,18 @@
           "title": "How Hundy landed on the ‘Hexed’ red carpet",
           "url": "https://www.marketingbrew.com/stories/hundy-disney-hexed-red-carpet-brand-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
           "postedAt": "2026-11-25T10:00:00.000Z"
+        },
+        {
+          "id": "om_5f881ec66b",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "Emplifi shares notes on social media marketing trends",
+          "url": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
+          "postedAt": "2026-11-24T22:15:49.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-29T07:23:15.070Z",
+      "lastUpdated": "2026-11-29T20:29:02.321Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
