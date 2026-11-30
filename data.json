@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-11-29T20:29:00.079Z",
+      "lastUpdated": "2026-11-30T08:16:18.744Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-29T20:29:01.117Z",
+      "lastUpdated": "2026-11-30T08:16:19.797Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -519,6 +519,30 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_75abd9e9ab",
+          "source": "The Verge",
+          "lang": "en",
+          "title": "The best Cyber Monday deals you can already shop",
+          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "postedAt": "2026-11-30T01:12:28.000Z"
+        },
+        {
+          "id": "om_4e8b26dd9d",
+          "source": "Wired",
+          "lang": "en",
+          "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+          "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+          "postedAt": "2026-11-30T00:17:24.000Z"
+        },
+        {
+          "id": "om_145431af6d",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "TikTok celebrates gamers at awards event",
+          "url": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/",
+          "postedAt": "2026-11-29T23:23:16.000Z"
+        },
         {
           "id": "om_df9a8b1c9c",
           "source": "Wired",
@@ -654,34 +678,10 @@
           "title": "How Hershey strategized its brand film to be more than a 90-minute ad",
           "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
           "postedAt": "2026-11-25T13:00:00.000Z"
-        },
-        {
-          "id": "om_347aabb79f",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Target’s New AI Assistant Is Just For Browsing, For Now",
-          "url": "https://www.adweek.com/commerce/targets-new-ai-assistant-is-just-for-browsing-for-now/",
-          "postedAt": "2026-11-25T12:50:33.000Z"
-        },
-        {
-          "id": "om_736e9da8ee",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "How Hundy landed on the ‘Hexed’ red carpet",
-          "url": "https://www.marketingbrew.com/stories/hundy-disney-hexed-red-carpet-brand-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-11-25T10:00:00.000Z"
-        },
-        {
-          "id": "om_5f881ec66b",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "Emplifi shares notes on social media marketing trends",
-          "url": "https://www.socialmediatoday.com/news/emplifi-shares-notes-on-social-media-marketing-trends/875699/",
-          "postedAt": "2026-11-24T22:15:49.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-29T20:29:02.321Z",
+      "lastUpdated": "2026-11-30T08:16:20.655Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
