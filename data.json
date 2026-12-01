@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-11-30T08:16:18.744Z",
+      "lastUpdated": "2026-12-01T01:58:05.069Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,22 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_43488b28ee",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "postedAt": "2026-11-30T16:02:00.000Z"
+        },
+        {
+          "id": "en_pod_lenny_s_podcast_d4370e1411",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "postedAt": "2026-11-30T13:04:13.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_ac63da5907",
           "source": "Lenny's Podcast",
@@ -355,22 +371,6 @@
           "postedAt": "2026-11-17T18:02:02.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_6dd50b81f3",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-          "postedAt": "2026-11-16T16:02:55.000Z"
-        },
-        {
-          "id": "en_pod_lenny_s_podcast_bda65706b0",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "How I fight token fraud as a solo founder",
-          "url": "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo",
-          "postedAt": "2026-11-16T13:04:09.000Z"
-        },
-        {
           "id": "en_pod_lex_fridman_podcast_54e95485ee",
           "source": "Lex Fridman Podcast",
           "platform": "podcast",
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-30T08:16:19.797Z",
+      "lastUpdated": "2026-12-01T01:58:06.149Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -520,168 +520,168 @@
       },
       "articles": [
         {
-          "id": "om_75abd9e9ab",
-          "source": "The Verge",
-          "lang": "en",
-          "title": "The best Cyber Monday deals you can already shop",
-          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-          "postedAt": "2026-11-30T01:12:28.000Z"
-        },
-        {
-          "id": "om_4e8b26dd9d",
+          "id": "om_83063a5469",
           "source": "Wired",
           "lang": "en",
-          "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
-          "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-          "postedAt": "2026-11-30T00:17:24.000Z"
+          "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
+          "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
+          "postedAt": "2026-11-30T21:27:32.000Z"
         },
         {
-          "id": "om_145431af6d",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok celebrates gamers at awards event",
-          "url": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/",
-          "postedAt": "2026-11-29T23:23:16.000Z"
-        },
-        {
-          "id": "om_df9a8b1c9c",
+          "id": "om_21e9b4f1e4",
           "source": "Wired",
           "lang": "en",
-          "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-          "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-          "postedAt": "2026-11-28T21:30:00.000Z"
+          "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+          "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
+          "postedAt": "2026-11-30T19:51:31.000Z"
         },
         {
-          "id": "om_97e4f63875",
+          "id": "om_6ea4438fda",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Coworking with Brennan White",
+          "url": "https://www.marketingbrew.com/stories/coworking-with-brennan-white?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-11-30T18:03:15.000Z"
+        },
+        {
+          "id": "om_173ed57956",
           "source": "Retail Dive",
+          "lang": "en",
+          "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
+          "url": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
+          "postedAt": "2026-11-30T18:02:00.000Z"
+        },
+        {
+          "id": "om_30f25b07ba",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "BJ’s launches first wave of SKU reset",
+          "url": "https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/",
+          "postedAt": "2026-11-30T17:18:00.000Z"
+        },
+        {
+          "id": "om_e505879fa7",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Anthropologie scrambles to meet a new fashion moment",
+          "url": "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/",
+          "postedAt": "2026-11-30T16:30:00.000Z"
+        },
+        {
+          "id": "om_2b7e27b41a",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "As shoppers cut spending, they’re holding onto beauty",
+          "url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/",
+          "postedAt": "2026-11-30T16:29:00.000Z"
+        },
+        {
+          "id": "om_6b7529f4ab",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Best Buy beats Q3 expectations as gaming boosts computer hardware sales",
+          "url": "https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/",
+          "postedAt": "2026-11-30T15:48:00.000Z"
+        },
+        {
+          "id": "om_5e5cfa5323",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Chewy jumps on stop-motion animation trend lighting up holiday ads",
+          "url": "https://www.retaildive.com/news/chewy-jumps-on-stop-motion-animation-trend-lighting-up-holiday-ads/875767/",
+          "postedAt": "2026-11-30T15:45:00.000Z"
+        },
+        {
+          "id": "om_4e730f2556",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Consumer sentiment surges following midterm elections: Conference Board",
+          "url": "https://www.retaildive.com/news/consumer-sentiment-surges-midterm-elections-conference-board-inflation-trump-economy-fed/875725/",
+          "postedAt": "2026-11-30T15:06:00.000Z"
+        },
+        {
+          "id": "om_f2486b9cde",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Why Chime took its marketing in-house — and what it has learned so far",
+          "url": "https://www.marketingdive.com/news/why-chime-took-its-marketing-in-house-and-what-it-has-learned-so-far/874935/",
+          "postedAt": "2026-11-30T15:00:00.000Z"
+        },
+        {
+          "id": "om_753b684573",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "KFC sends the Colonel to Arrakis with multichannel ‘Dune’ collaboration",
+          "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
+          "postedAt": "2026-11-30T14:00:00.000Z"
+        },
+        {
+          "id": "om_f4c695777f",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Danone’s new CMO will integrate media with recommendation-led model",
+          "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
+          "postedAt": "2026-11-30T14:00:00.000Z"
+        },
+        {
+          "id": "om_05e6040ac0",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Less than half of programmatic ad spend reaches quality media: report",
+          "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+          "postedAt": "2026-11-30T14:00:00.000Z"
+        },
+        {
+          "id": "om_a64e8303a9",
+          "source": "Marketing Dive",
           "lang": "en",
           "title": "Winners and losers of Black Friday 2026",
-          "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
-          "postedAt": "2026-11-28T18:26:00.000Z"
+          "url": "https://www.marketingdive.com/news/winners-and-losers-black-friday-2026/875836/",
+          "postedAt": "2026-11-30T13:28:00.000Z"
         },
         {
-          "id": "om_c68e81568b",
+          "id": "om_02d71b4de6",
           "source": "Adweek",
           "lang": "en",
-          "title": "For Macy’s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
-          "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
-          "postedAt": "2026-11-28T06:00:00.000Z"
+          "title": "When Your Best Marketer Isn’t Right for Your Biggest Brand",
+          "url": "https://www.adweek.com/brand-marketing/when-your-best-marketer-isnt-right-for-your-biggest-brand/",
+          "postedAt": "2026-11-30T12:08:49.000Z"
         },
         {
-          "id": "om_b059694cd1",
+          "id": "om_14d2096b07",
           "source": "Adweek",
           "lang": "en",
-          "title": "Show Your Work: Platforms Must Make Safety Decisions That Brands Can Verify",
-          "url": "https://www.adweek.com/social-marketing/show-your-work-platforms-must-make-safety-decisions-that-brands-can-verify/",
-          "postedAt": "2026-11-27T06:00:00.000Z"
+          "title": "US Shoppers Spent $13 Billion on Black Friday, Driven by Steep Deals and Essentials",
+          "url": "https://www.adweek.com/commerce/us-shoppers-spent-13-billion-on-black-friday-driven-by-steep-deals-and-essentials/",
+          "postedAt": "2026-11-30T10:30:18.000Z"
         },
         {
-          "id": "om_ee665e6e2d",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "5 Black Friday Truths About Gen Z Shoppers and the Mall",
-          "url": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/",
-          "postedAt": "2026-11-27T06:00:00.000Z"
-        },
-        {
-          "id": "om_21f0830057",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "‘Heartbroken’: Macy’s 100th Thanksgiving Day parade postponed",
-          "url": "https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/",
-          "postedAt": "2026-11-25T23:40:00.000Z"
-        },
-        {
-          "id": "om_ba7672fbda",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "For some brands, humor plus niche targeting is a winning formula",
-          "url": "https://www.marketingbrew.com/stories/humor-niche-targeting-marketing-columbia-goodwipes?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-11-25T20:10:00.000Z"
-        },
-        {
-          "id": "om_dc8e487040",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Want to Sell an Agency? Launch a Creator Marketing Firm",
-          "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/",
-          "postedAt": "2026-11-25T19:00:00.000Z"
-        },
-        {
-          "id": "om_2791321067",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Shein to pay $100M in FTC settlement over deceptive practices claims",
-          "url": "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
-          "postedAt": "2026-11-25T16:25:00.000Z"
-        },
-        {
-          "id": "om_cb6391d209",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Tech ad spend continues to grow, but AI industry worries could usher in a slowdown: report",
-          "url": "https://www.marketingbrew.com/stories/tech-ad-spend-growth-ai-industry-slowdown?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-11-25T16:00:00.000Z"
-        },
-        {
-          "id": "om_991328fe9d",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Holiday marketing hits inflection point in 2026: What brands need to know",
-          "url": "https://www.retaildive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/875056/",
-          "postedAt": "2026-11-25T15:57:00.000Z"
-        },
-        {
-          "id": "om_bc9234ca75",
+          "id": "om_d32d80d5fa",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "Geico unites brand icons in holiday ad mixing human craft, nostalgia",
-          "url": "https://www.marketingdive.com/news/geico-unites-brand-icons-in-holiday-ad-mixing-human-craft-nostalgia/875728/",
-          "postedAt": "2026-11-25T15:46:00.000Z"
+          "title": "How brands can turn consumer moments into stories that resonate",
+          "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
+          "postedAt": "2026-11-30T10:00:00.000Z"
         },
         {
-          "id": "om_324d99a687",
+          "id": "om_5e1a7359a3",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Marketers don’t need more AI tools. They need AI that actually helps.",
+          "url": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
+          "postedAt": "2026-11-30T10:00:00.000Z"
+        },
+        {
+          "id": "om_9147ff0c71",
           "source": "Retail Dive",
           "lang": "en",
-          "title": "Nike ‘absolutely making the right decision with Jordan’: Dick’s Sporting Goods",
-          "url": "https://www.retaildive.com/news/nike-jordan-dicks-sporting-goods-foot-locker-q3/875628/",
-          "postedAt": "2026-11-25T14:18:00.000Z"
-        },
-        {
-          "id": "om_00c7c62845",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Brandweek 2026: Consumer-First Still Beats AI-First ft. Laura Knebusch",
-          "url": "https://www.adweek.com/brand-marketing/brandweek-2026-consumer-first-still-beats-ai-first-ft-laura-knebusch/",
-          "postedAt": "2026-11-25T14:02:23.000Z"
-        },
-        {
-          "id": "om_981cf2597f",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Kraft Heinz isn’t afraid to get cheesy with its NFL sponsorship",
-          "url": "https://www.marketingbrew.com/stories/nfl-sponsorship-kraft-heinz-velveeta-cheese-pylons?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-11-25T13:24:49.000Z"
-        },
-        {
-          "id": "om_0ce9d82fb3",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Brands turn to handmade craft, handfuls of creators for holiday season",
-          "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
-          "postedAt": "2026-11-25T13:00:00.000Z"
-        },
-        {
-          "id": "om_59a311dd26",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "How Hershey strategized its brand film to be more than a 90-minute ad",
-          "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
-          "postedAt": "2026-11-25T13:00:00.000Z"
+          "title": "The scarcity of quality: Why retailers are competing for the best mall locations",
+          "url": "https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
+          "postedAt": "2026-11-30T10:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-11-30T08:16:20.655Z",
+      "lastUpdated": "2026-12-01T01:58:07.000Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
