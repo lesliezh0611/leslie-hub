@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-02T10:48:00.114Z",
+      "lastUpdated": "2026-12-03T15:01:54.125Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_the_knowledge_project_2c804f5c54",
+          "source": "The Knowledge Project",
+          "platform": "podcast",
+          "topic": "Ron Johnson: Building the Apple Store with Steve Jobs",
+          "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+          "postedAt": "2026-12-03T10:55:00.000Z"
+        },
         {
           "id": "en_pod_lex_fridman_podcast_f53194da2a",
           "source": "Lex Fridman Podcast",
@@ -427,10 +435,10 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-02T10:48:01.066Z",
+      "lastUpdated": "2026-12-03T15:01:55.245Z",
       "targetItems": 20,
       "freshnessDays": 21,
-      "freshCountLabel": "14 fresh updates from the last 21 days"
+      "freshCountLabel": "15 fresh updates from the last 21 days"
     },
     "overseaMarketing": {
       "title": "Oversea Marketing",
@@ -520,12 +528,156 @@
       },
       "articles": [
         {
-          "id": "om_2bc2e49944",
+          "id": "om_7348eee2ff",
+          "source": "Wired",
+          "lang": "en",
+          "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+          "postedAt": "2026-12-03T14:00:00.000Z"
+        },
+        {
+          "id": "om_3cb9cfe12b",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Reese’s reimagines Christmas traditions with Peanut Butter Tree farm",
+          "url": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+          "postedAt": "2026-12-03T14:00:00.000Z"
+        },
+        {
+          "id": "om_7e0289460b",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "‘The library is actually cool’: Brands are lining up to collab with the New York Public Library",
+          "url": "https://www.marketingbrew.com/stories/brands-partering-with-the-new-york-public-library?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-03T13:35:34.000Z"
+        },
+        {
+          "id": "om_cccff39dc5",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "AI can make retail media smarter, but it can’t make customers care",
+          "url": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/",
+          "postedAt": "2026-12-03T13:00:00.000Z"
+        },
+        {
+          "id": "om_0c3b3270e3",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "What happened when an agency gave AI agents access to a credit card to holiday shop",
+          "url": "https://www.marketingbrew.com/stories/holiday-shopping-agentic-behavior-study-results-dentsu?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-03T10:00:00.000Z"
+        },
+        {
+          "id": "om_577f905639",
           "source": "Adweek",
           "lang": "en",
-          "title": "The Late Warren Buffett Bought a Slew of Famous Brands—But Not Without Trying Them First",
-          "url": "https://www.adweek.com/brand-marketing/the-late-warren-buffett-bought-a-slew-of-famous-brandsbut-not-without-trying-them-first/",
-          "postedAt": "2026-12-02T04:23:47.000Z"
+          "title": "Instacart Opens Up Ads in AI Assistant Clementine",
+          "url": "https://www.adweek.com/commerce/instacart-opens-up-ads-in-ai-assistant-clementine/",
+          "postedAt": "2026-12-03T09:00:00.000Z"
+        },
+        {
+          "id": "om_58ec742932",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Triton Digital Launches Video Podcast Advertising Capabilities",
+          "url": "https://www.adweek.com/programmatic/triton-digital-launches-video-podcast-advertising-capabilities/",
+          "postedAt": "2026-12-03T06:00:00.000Z"
+        },
+        {
+          "id": "om_edc19a6c13",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Free Agents: Alicia Tillman on the One Word She Sees In Every CMO Job Spec",
+          "url": "https://www.adweek.com/brand-marketing/free-agents-alicia-tillman-on-the-one-word-she-sees-in-every-cmo-job-spec/",
+          "postedAt": "2026-12-03T06:00:00.000Z"
+        },
+        {
+          "id": "om_9dcf29b20c",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+          "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+          "postedAt": "2026-12-02T22:44:41.000Z"
+        },
+        {
+          "id": "om_d3081c6899",
+          "source": "Wired",
+          "lang": "en",
+          "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+          "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+          "postedAt": "2026-12-02T21:48:35.000Z"
+        },
+        {
+          "id": "om_2506676436",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Former RadioShack owners ordered to pay SEC over $6.6M",
+          "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/",
+          "postedAt": "2026-12-02T17:35:00.000Z"
+        },
+        {
+          "id": "om_1e818ebb6f",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Macy’s hits its stride",
+          "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/",
+          "postedAt": "2026-12-02T17:17:00.000Z"
+        },
+        {
+          "id": "om_b8f49abeeb",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Signet is focused on value this holiday season. And it’s working.",
+          "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/",
+          "postedAt": "2026-12-02T17:11:00.000Z"
+        },
+        {
+          "id": "om_1531f6683e",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "NRF sticks to holiday forecast even after record Black Friday",
+          "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/",
+          "postedAt": "2026-12-02T16:24:00.000Z"
+        },
+        {
+          "id": "om_49f856efa5",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Don Julio, DoorDash tap Lil Jon and Big Sean to assist last-minute gift-givers",
+          "url": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
+          "postedAt": "2026-12-02T15:49:00.000Z"
+        },
+        {
+          "id": "om_cf5ea1c0e9",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
+          "url": "https://www.marketingdive.com/news/with-super-bowl-61-disney-builds-new-template-for-tentpole-advertising/876080/",
+          "postedAt": "2026-12-02T14:53:00.000Z"
+        },
+        {
+          "id": "om_a8aa066589",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Ally’s CMO on women’s sports and marketing that moves at the speed of bots",
+          "url": "https://www.marketingdive.com/news/allys-cmo-on-womens-sports-and-marketing-that-moves-at-the-speed-of-bots/875638/",
+          "postedAt": "2026-12-02T13:00:00.000Z"
+        },
+        {
+          "id": "om_59102af50c",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Snickers Promises Humor for Super Bowl 61, Though Not Everyone Has Laughed in the Past",
+          "url": "https://www.adweek.com/brand-marketing/snickers-promises-humor-for-super-bowl-61-though-not-everyone-has-laughed-in-the-past/",
+          "postedAt": "2026-12-02T09:00:00.000Z"
+        },
+        {
+          "id": "om_ea8830958c",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "ADWEEK Commerce Advantage: Holiday Shopping Starts Strong, Even if Shoppers are Cash-Strapped",
+          "url": "https://www.adweek.com/commerce/adweek-commerce-advantage-holiday-shopping-starts-strong-even-if-shoppers-are-cash-strapped/",
+          "postedAt": "2026-12-02T08:53:20.000Z"
         },
         {
           "id": "om_331832a0aa",
@@ -534,154 +686,10 @@
           "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
           "url": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
           "postedAt": "2026-12-01T20:00:15.000Z"
-        },
-        {
-          "id": "om_c33f0ca100",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Are employees retailers’ best brand ambassadors?",
-          "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
-          "postedAt": "2026-12-01T17:35:00.000Z"
-        },
-        {
-          "id": "om_69f4d54f78",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Cyber Monday raked in sales as shoppers sought out electronics",
-          "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
-          "postedAt": "2026-12-01T17:15:00.000Z"
-        },
-        {
-          "id": "om_8e94704062",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Swimwear brand Summersalt shuts down",
-          "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/",
-          "postedAt": "2026-12-01T17:03:00.000Z"
-        },
-        {
-          "id": "om_b87cdf5fbc",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Authentic Brands Group acquires O’Neill IP",
-          "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/",
-          "postedAt": "2026-12-01T16:37:00.000Z"
-        },
-        {
-          "id": "om_0fbb8eebb8",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Skims hires familiar face for first marketing chief as brand scales globally",
-          "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/",
-          "postedAt": "2026-12-01T15:58:00.000Z"
-        },
-        {
-          "id": "om_6de3cbd060",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Are employees retailers’ best brand ambassadors?",
-          "url": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535/",
-          "postedAt": "2026-12-01T15:13:00.000Z"
-        },
-        {
-          "id": "om_06c736efd0",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Skims hires familiar face for first CMO as brand scales globally",
-          "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
-          "postedAt": "2026-12-01T14:52:00.000Z"
-        },
-        {
-          "id": "om_3b1e521af6",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
-          "url": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/",
-          "postedAt": "2026-12-01T14:27:00.000Z"
-        },
-        {
-          "id": "om_d5af487361",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "AMC Merry About Best Christmas Ever, Including Revenue and Sponsor Growth",
-          "url": "https://www.adweek.com/convergent-tv/amc-merry-about-best-christmas-ever-including-revenue-and-sponsor-growth/",
-          "postedAt": "2026-12-01T13:03:10.000Z"
-        },
-        {
-          "id": "om_5a98020ed2",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Beyond the Usual Suspects: Ryan Schinman Rethinks Celebrity Partnerships",
-          "url": "https://www.adweek.com/brand-marketing/beyond-the-usual-suspects-ryan-schinman-rethinks-celebrity-partnerships/",
-          "postedAt": "2026-12-01T12:20:55.000Z"
-        },
-        {
-          "id": "om_f1f1b0f7b4",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
-          "url": "https://www.adweek.com/commerce/inflation-hasnt-scared-consumers-from-holiday-spendingyet/",
-          "postedAt": "2026-12-01T12:07:19.000Z"
-        },
-        {
-          "id": "om_38281cdf5e",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Pinterest enhances AI tools in time for the holidays",
-          "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/",
-          "postedAt": "2026-12-01T12:00:00.000Z"
-        },
-        {
-          "id": "om_17a68431c3",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Don’t Let AI Write Your First Draft",
-          "url": "https://www.adweek.com/brand-marketing/dont-let-ai-write-your-first-draft/",
-          "postedAt": "2026-12-01T11:41:33.000Z"
-        },
-        {
-          "id": "om_dded70d501",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Burger King Boss Tom Curtis Hit the Road to Eat With Customers. Here’s What They Told Him.",
-          "url": "https://www.adweek.com/brand-marketing/burger-king-boss-tom-curtis-hit-the-road-to-eat-with-customers-heres-what-they-told-him/",
-          "postedAt": "2026-12-01T11:05:02.000Z"
-        },
-        {
-          "id": "om_1e627d2fc4",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Turning Passion Into a Media Business ft. Amanda Hirsch & Mark Mullett",
-          "url": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/",
-          "postedAt": "2026-12-01T10:12:34.000Z"
-        },
-        {
-          "id": "om_0e57766170",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Understand Where the Customer Is (Not Where You Want Them to Be) ft. Shachar Scott",
-          "url": "https://www.adweek.com/brand-marketing/understand-where-the-customer-is-not-where-you-want-them-to-be-ft-shachar-scott/",
-          "postedAt": "2026-12-01T09:37:32.000Z"
-        },
-        {
-          "id": "om_83063a5469",
-          "source": "Wired",
-          "lang": "en",
-          "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-          "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
-          "postedAt": "2026-11-30T21:27:32.000Z"
-        },
-        {
-          "id": "om_2d7005ced9",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok kicks off the holidays with Mariah Carey livestream",
-          "url": "https://www.socialmediatoday.com/news/tiktok-kicks-off-the-holidays-with-mariah-carey-livestream/875930/",
-          "postedAt": "2026-11-30T20:02:19.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-02T10:48:02.726Z",
+      "lastUpdated": "2026-12-03T15:01:56.736Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
