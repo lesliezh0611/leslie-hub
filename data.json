@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-05T07:42:10.606Z",
+      "lastUpdated": "2026-12-05T20:27:14.444Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_3fb5e55cf4",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "postedAt": "2026-12-05T17:02:08.000Z"
+        },
         {
           "id": "en_pod_the_knowledge_project_2c804f5c54",
           "source": "The Knowledge Project",
@@ -363,14 +371,6 @@
           "postedAt": "2026-11-22T13:31:53.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_046340afda",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
-          "postedAt": "2026-11-21T16:49:56.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_2b0ab462bc",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-05T07:42:11.703Z",
+      "lastUpdated": "2026-12-05T20:27:15.246Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -624,22 +624,6 @@
           "postedAt": "2026-12-03T22:27:39.000Z"
         },
         {
-          "id": "om_7b3f4e6407",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "postedAt": "2026-12-03T22:22:38.000Z"
-        },
-        {
-          "id": "om_abda87fd79",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-          "postedAt": "2026-12-03T22:10:01.000Z"
-        },
-        {
           "id": "om_aa13987bbe",
           "source": "Retail Dive",
           "lang": "en",
@@ -686,10 +670,26 @@
           "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
           "url": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
           "postedAt": "2026-12-03T16:27:00.000Z"
+        },
+        {
+          "id": "om_ef9922b823",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+          "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
+          "postedAt": "2026-12-03T16:00:00.000Z"
+        },
+        {
+          "id": "om_8f3ced88d1",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "AI agents obscure advertisers’ view into customer journey data: report",
+          "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
+          "postedAt": "2026-12-03T15:51:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-05T07:42:13.325Z",
+      "lastUpdated": "2026-12-05T20:27:15.990Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
