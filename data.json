@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-04T13:25:36.342Z",
+      "lastUpdated": "2026-12-05T07:42:10.606Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-04T13:25:37.454Z",
+      "lastUpdated": "2026-12-05T07:42:11.703Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -528,12 +528,76 @@
       },
       "articles": [
         {
+          "id": "om_a3d4a32d60",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Ulta inks multiyear partnership with NFL",
+          "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
+          "postedAt": "2026-12-04T17:22:00.000Z"
+        },
+        {
+          "id": "om_96aed829ee",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Will 2027 be Torrid’s year?",
+          "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
+          "postedAt": "2026-12-04T17:18:00.000Z"
+        },
+        {
+          "id": "om_f48803a584",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Rhone names first president and apparel faces new tariff woes",
+          "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
+          "postedAt": "2026-12-04T16:54:00.000Z"
+        },
+        {
+          "id": "om_5bf615839c",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Amazon retail division sees job cuts, again",
+          "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+          "postedAt": "2026-12-04T16:24:00.000Z"
+        },
+        {
+          "id": "om_248b6496a2",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Why Adobe’s first F1 deal embodies the brand’s new approach to sports",
+          "url": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-04T16:00:00.000Z"
+        },
+        {
+          "id": "om_e34087d3b0",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
+          "url": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
+          "postedAt": "2026-12-04T15:12:00.000Z"
+        },
+        {
+          "id": "om_836875a75e",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Influencers are changing holiday marketing: What advertisers need to know",
+          "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+          "postedAt": "2026-12-04T14:18:21.000Z"
+        },
+        {
           "id": "om_626a8db720",
           "source": "Wired",
           "lang": "en",
           "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
           "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
           "postedAt": "2026-12-04T12:00:00.000Z"
+        },
+        {
+          "id": "om_f7cf3eac4d",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
+          "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+          "postedAt": "2026-12-04T11:33:05.000Z"
         },
         {
           "id": "om_95230d3fb9",
@@ -576,14 +640,6 @@
           "postedAt": "2026-12-03T22:10:01.000Z"
         },
         {
-          "id": "om_a4af4f6cdd",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-          "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-          "postedAt": "2026-12-03T19:02:41.000Z"
-        },
-        {
           "id": "om_aa13987bbe",
           "source": "Retail Dive",
           "lang": "en",
@@ -624,72 +680,16 @@
           "postedAt": "2026-12-03T17:01:00.000Z"
         },
         {
-          "id": "om_09499c1c19",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Victoria’s Secret & Co. will shut down Adore Me next year",
-          "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
-          "postedAt": "2026-12-03T16:45:00.000Z"
-        },
-        {
           "id": "om_aa5dc5430e",
           "source": "Marketing Dive",
           "lang": "en",
           "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
           "url": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
           "postedAt": "2026-12-03T16:27:00.000Z"
-        },
-        {
-          "id": "om_ef9922b823",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
-          "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
-          "postedAt": "2026-12-03T16:00:00.000Z"
-        },
-        {
-          "id": "om_22636698d5",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Allbirds owner acquires Toms in joint venture with Iconix",
-          "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/",
-          "postedAt": "2026-12-03T15:56:00.000Z"
-        },
-        {
-          "id": "om_8f3ced88d1",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "AI agents obscure advertisers’ view into customer journey data: report",
-          "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
-          "postedAt": "2026-12-03T15:51:00.000Z"
-        },
-        {
-          "id": "om_7f09a30a99",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Abercrombie & Fitch casts real-life ‘Off Campus’ couple for holiday campaign",
-          "url": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
-          "postedAt": "2026-12-03T15:23:00.000Z"
-        },
-        {
-          "id": "om_2eba694c82",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
-          "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
-          "postedAt": "2026-12-03T15:18:00.000Z"
-        },
-        {
-          "id": "om_cb2ce000b6",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Quince, Listerine, and Snap’s Specs Will Make Their Super Bowl Debuts",
-          "url": "https://www.adweek.com/brand-marketing/quince-listerine-snap-specs-super-bowl-ads/",
-          "postedAt": "2026-12-03T14:07:08.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-04T13:25:38.858Z",
+      "lastUpdated": "2026-12-05T07:42:13.325Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
