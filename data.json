@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-06T20:28:39.213Z",
+      "lastUpdated": "2026-12-07T08:03:17.245Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-06T20:28:40.423Z",
+      "lastUpdated": "2026-12-07T08:03:18.284Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -527,6 +527,30 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_86c09723bd",
+          "source": "The Verge",
+          "lang": "en",
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+          "postedAt": "2026-12-07T01:05:21.000Z"
+        },
+        {
+          "id": "om_5729a9ee2a",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "TikTok shares top trends for 2026",
+          "url": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
+          "postedAt": "2026-12-06T21:18:37.000Z"
+        },
+        {
+          "id": "om_655adb42b5",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
+          "url": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
+          "postedAt": "2026-12-06T19:01:00.000Z"
+        },
         {
           "id": "om_a3d4a32d60",
           "source": "Retail Dive",
@@ -662,34 +686,10 @@
           "title": "Could more store associates solve Dollar General’s FTC woes?",
           "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/",
           "postedAt": "2026-12-03T17:01:00.000Z"
-        },
-        {
-          "id": "om_aa5dc5430e",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
-          "url": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
-          "postedAt": "2026-12-03T16:27:00.000Z"
-        },
-        {
-          "id": "om_ef9922b823",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
-          "url": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
-          "postedAt": "2026-12-03T16:00:00.000Z"
-        },
-        {
-          "id": "om_8f3ced88d1",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "AI agents obscure advertisers’ view into customer journey data: report",
-          "url": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
-          "postedAt": "2026-12-03T15:51:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-06T20:28:41.971Z",
+      "lastUpdated": "2026-12-07T08:03:20.287Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
