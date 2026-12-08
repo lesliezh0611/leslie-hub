@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-07T08:03:17.245Z",
+      "lastUpdated": "2026-12-08T01:57:43.769Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,22 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_312a10508e",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "postedAt": "2026-12-07T16:01:47.000Z"
+        },
+        {
+          "id": "en_pod_lenny_s_podcast_bdf6e44674",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "postedAt": "2026-12-07T13:02:54.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_7b997d1400",
           "source": "Lenny's Podcast",
@@ -355,22 +371,6 @@
           "postedAt": "2026-11-25T13:04:21.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_0fa181a123",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-          "postedAt": "2026-11-23T16:01:48.000Z"
-        },
-        {
-          "id": "en_pod_lenny_s_podcast_eb28781016",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
-          "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
-          "postedAt": "2026-11-23T13:04:43.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_2b0ab462bc",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-07T08:03:18.284Z",
+      "lastUpdated": "2026-12-08T01:57:45.146Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -528,168 +528,168 @@
       },
       "articles": [
         {
-          "id": "om_86c09723bd",
-          "source": "The Verge",
+          "id": "om_f478bfb1f6",
+          "source": "Marketing Dive",
           "lang": "en",
-          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-          "postedAt": "2026-12-07T01:05:21.000Z"
+          "title": "Email won’t tell you when it breaks. But your missed targets will.",
+          "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
+          "postedAt": "2026-12-07T22:00:00.000Z"
         },
         {
-          "id": "om_5729a9ee2a",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok shares top trends for 2026",
-          "url": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/",
-          "postedAt": "2026-12-06T21:18:37.000Z"
-        },
-        {
-          "id": "om_655adb42b5",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
-          "url": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
-          "postedAt": "2026-12-06T19:01:00.000Z"
-        },
-        {
-          "id": "om_a3d4a32d60",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Ulta inks multiyear partnership with NFL",
-          "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
-          "postedAt": "2026-12-04T17:22:00.000Z"
-        },
-        {
-          "id": "om_96aed829ee",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Will 2027 be Torrid’s year?",
-          "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
-          "postedAt": "2026-12-04T17:18:00.000Z"
-        },
-        {
-          "id": "om_f48803a584",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Rhone names first president and apparel faces new tariff woes",
-          "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
-          "postedAt": "2026-12-04T16:54:00.000Z"
-        },
-        {
-          "id": "om_5bf615839c",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Amazon retail division sees job cuts, again",
-          "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
-          "postedAt": "2026-12-04T16:24:00.000Z"
-        },
-        {
-          "id": "om_248b6496a2",
+          "id": "om_d876bb9bc5",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "Why Adobe’s first F1 deal embodies the brand’s new approach to sports",
-          "url": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-04T16:00:00.000Z"
+          "title": "Coworking with Cristina Tazza",
+          "url": "https://www.marketingbrew.com/stories/coworking-with-cristina-tazza?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-07T19:52:42.000Z"
         },
         {
-          "id": "om_e34087d3b0",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
-          "url": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
-          "postedAt": "2026-12-04T15:12:00.000Z"
-        },
-        {
-          "id": "om_836875a75e",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Influencers are changing holiday marketing: What advertisers need to know",
-          "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
-          "postedAt": "2026-12-04T14:18:21.000Z"
-        },
-        {
-          "id": "om_626a8db720",
+          "id": "om_212cbc7aef",
           "source": "Wired",
           "lang": "en",
-          "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-          "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-          "postedAt": "2026-12-04T12:00:00.000Z"
+          "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+          "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+          "postedAt": "2026-12-07T19:39:53.000Z"
         },
         {
-          "id": "om_f7cf3eac4d",
-          "source": "Adweek",
+          "id": "om_17e86b5818",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
-          "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-          "postedAt": "2026-12-04T11:33:05.000Z"
+          "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+          "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+          "postedAt": "2026-12-07T18:40:00.000Z"
         },
         {
-          "id": "om_95230d3fb9",
+          "id": "om_4ef45c68a2",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "All Children’s Place stores to close despite $31M bid",
+          "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
+          "postedAt": "2026-12-07T17:09:00.000Z"
+        },
+        {
+          "id": "om_ad1e84565c",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "FullBeauty pushes for Destination XL merger",
+          "url": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
+          "postedAt": "2026-12-07T17:06:00.000Z"
+        },
+        {
+          "id": "om_b717e500c6",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "How do you market a Hunger Games movie in these times?",
-          "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-04T10:00:00.000Z"
+          "title": "Inside Ogilvy and CAA’s new platform for AI-generated celeb ads",
+          "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-07T17:00:00.000Z"
         },
         {
-          "id": "om_62d039346c",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Spotify to Apple",
-          "url": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-spotify-to-apple/",
-          "postedAt": "2026-12-04T06:00:00.000Z"
-        },
-        {
-          "id": "om_ea9aef79c4",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
-          "url": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
-          "postedAt": "2026-12-03T22:27:39.000Z"
-        },
-        {
-          "id": "om_aa13987bbe",
+          "id": "om_2501be58d7",
           "source": "Retail Dive",
           "lang": "en",
-          "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
-          "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
-          "postedAt": "2026-12-03T18:23:00.000Z"
+          "title": "At Home names Crate and Barrel, Paper Source vet as chief product officer",
+          "url": "https://www.retaildive.com/news/at-home-chief-product-officer-sandy-kortright/876556/",
+          "postedAt": "2026-12-07T16:58:00.000Z"
         },
         {
-          "id": "om_fedbb98bef",
+          "id": "om_c53e61cea7",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Grove Collaborative at risk of NYSE delisting, again",
+          "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/",
+          "postedAt": "2026-12-07T16:50:00.000Z"
+        },
+        {
+          "id": "om_3e7efd24ac",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+          "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+          "postedAt": "2026-12-07T15:51:24.000Z"
+        },
+        {
+          "id": "om_4aeebf2b84",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+          "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+          "postedAt": "2026-12-07T14:30:00.000Z"
+        },
+        {
+          "id": "om_7dc502d857",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
+          "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
+          "postedAt": "2026-12-07T14:00:00.000Z"
+        },
+        {
+          "id": "om_ca8bd1681e",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Consumer spending beyond the holidays",
+          "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
+          "postedAt": "2026-12-07T14:00:00.000Z"
+        },
+        {
+          "id": "om_ed312bb0bc",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+          "url": "https://www.retaildive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876403/",
+          "postedAt": "2026-12-07T14:00:00.000Z"
+        },
+        {
+          "id": "om_2172797d90",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Hinge turns Gen Z dating insights into relatable campaigns",
+          "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+          "postedAt": "2026-12-07T13:00:00.000Z"
+        },
+        {
+          "id": "om_229ce9bca0",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "How Wrapped-style recaps became a brand phenomenon",
-          "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-03T18:19:20.000Z"
+          "title": "Morgan & Morgan expands monster sponsorship roster with Monster Jam truck",
+          "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-07T13:00:00.000Z"
         },
         {
-          "id": "om_4e3e8fe3b2",
-          "source": "Retail Dive",
+          "id": "om_d20096ca41",
+          "source": "Adweek",
           "lang": "en",
-          "title": "Destination XL is confident in its strategy. It just needs shoppers to come through its doors",
-          "url": "https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263/",
-          "postedAt": "2026-12-03T17:48:00.000Z"
+          "title": "Virtual Vanguard: Rebuilding the Marketing Team",
+          "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/",
+          "postedAt": "2026-12-07T12:31:53.000Z"
         },
         {
-          "id": "om_d993e0e482",
-          "source": "Retail Dive",
+          "id": "om_8c69173b5d",
+          "source": "Adweek",
           "lang": "en",
-          "title": "Victoria’s Secret renews focus on international growth",
-          "url": "https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279/",
-          "postedAt": "2026-12-03T17:40:00.000Z"
+          "title": "Publicis’ Le Truc Taps Ex-Ogilvy PR CEO to Lead New Social and Creator Practice",
+          "url": "https://www.adweek.com/agencies/publicis-le-truc-taps-ex-ogilvy-pr-ceo-to-lead-new-social-and-creator-practice/",
+          "postedAt": "2026-12-07T12:26:21.000Z"
         },
         {
-          "id": "om_ca2ac1fa48",
-          "source": "Retail Dive",
+          "id": "om_80f508073f",
+          "source": "Adweek",
           "lang": "en",
-          "title": "Could more store associates solve Dollar General’s FTC woes?",
-          "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/",
-          "postedAt": "2026-12-03T17:01:00.000Z"
+          "title": "Creators ARE the Media Now ft. Samantha Maltin",
+          "url": "https://www.adweek.com/brand-marketing/creators-are-the-media-now-ft-samantha-maltin/",
+          "postedAt": "2026-12-07T10:32:00.000Z"
+        },
+        {
+          "id": "om_2291b77c55",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Mindy Kaling Laughs Off Comments About Her GLP-1 Weight Loss in Ro’s New Campaign",
+          "url": "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign/",
+          "postedAt": "2026-12-07T10:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-07T08:03:20.287Z",
+      "lastUpdated": "2026-12-08T01:57:46.755Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
