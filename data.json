@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-08T01:57:43.769Z",
+      "lastUpdated": "2026-12-08T23:30:59.888Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_aaf665b8f7",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "The management training you never got",
+          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+          "postedAt": "2026-12-08T14:31:17.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_312a10508e",
           "source": "Lenny's Podcast",
@@ -363,14 +371,6 @@
           "postedAt": "2026-11-26T10:55:00.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_f7effe0849",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-          "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
-          "postedAt": "2026-11-25T13:04:21.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_2b0ab462bc",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-08T01:57:45.146Z",
+      "lastUpdated": "2026-12-08T23:31:00.659Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -528,168 +528,168 @@
       },
       "articles": [
         {
-          "id": "om_f478bfb1f6",
-          "source": "Marketing Dive",
+          "id": "om_adc3f73161",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "Email won’t tell you when it breaks. But your missed targets will.",
-          "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
-          "postedAt": "2026-12-07T22:00:00.000Z"
+          "title": "Lululemon plots footwear exit as revenue plummets 9%",
+          "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+          "postedAt": "2026-12-08T21:38:00.000Z"
         },
         {
-          "id": "om_d876bb9bc5",
+          "id": "om_be4c144508",
+          "source": "The Verge",
+          "lang": "en",
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "postedAt": "2026-12-08T21:31:54.000Z"
+        },
+        {
+          "id": "om_8ccee66117",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "Coworking with Cristina Tazza",
-          "url": "https://www.marketingbrew.com/stories/coworking-with-cristina-tazza?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-07T19:52:42.000Z"
+          "title": "Why ShopMy pared down its paid media strategy",
+          "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-08T19:29:45.000Z"
         },
         {
-          "id": "om_212cbc7aef",
+          "id": "om_fe45116b53",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "postedAt": "2026-12-08T18:00:00.000Z"
+        },
+        {
+          "id": "om_88d9b5a5d6",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "DSW stumbles as consumers drag their feet",
+          "url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
+          "postedAt": "2026-12-08T17:32:00.000Z"
+        },
+        {
+          "id": "om_e328c05589",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
+          "url": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
+          "postedAt": "2026-12-08T17:23:00.000Z"
+        },
+        {
+          "id": "om_aa2d1f50a0",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Famous Footwear to close 50 stores by the end of the year",
+          "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+          "postedAt": "2026-12-08T17:11:00.000Z"
+        },
+        {
+          "id": "om_a6876f4f08",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+          "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/",
+          "postedAt": "2026-12-08T16:18:00.000Z"
+        },
+        {
+          "id": "om_5161634460",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities",
+          "url": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
+          "postedAt": "2026-12-08T16:15:51.000Z"
+        },
+        {
+          "id": "om_3bc52280f9",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "How Bel Turned a Silent Cow Into Over 2 Billion Impressions",
+          "url": "https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/",
+          "postedAt": "2026-12-08T16:05:27.000Z"
+        },
+        {
+          "id": "om_404d82977c",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Expedia helps ‘Emily in Paris’ tour Europe in whimsical new ads",
+          "url": "https://www.marketingdive.com/news/expedia-helps-emily-in-paris-tour-europe-in-whimsical-new-ads/876656/",
+          "postedAt": "2026-12-08T15:39:00.000Z"
+        },
+        {
+          "id": "om_92965dfc90",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "AI agents obscure advertisers’ view into customer journey data",
+          "url": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
+          "postedAt": "2026-12-08T14:55:00.000Z"
+        },
+        {
+          "id": "om_18b3725d73",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "The best campaigns of 2026 show how brands are listening to consumers",
+          "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+          "postedAt": "2026-12-08T13:51:00.000Z"
+        },
+        {
+          "id": "om_419bdee3dd",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Search Is Footing Retail Media’s Bill in 2027",
+          "url": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/",
+          "postedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "om_023c6a063d",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
+          "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
+          "postedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "om_4171f99915",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Inside Expedia’s ‘Emily in Paris’ campaign to inspire travelers to jet-set",
+          "url": "https://www.marketingbrew.com/stories/expedia-emily-in-paris-netflix-campaign-set-jetting?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "om_d533d9e93d",
           "source": "Wired",
           "lang": "en",
-          "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-          "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
-          "postedAt": "2026-12-07T19:39:53.000Z"
+          "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
+          "url": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
+          "postedAt": "2026-12-08T12:00:00.000Z"
         },
         {
-          "id": "om_17e86b5818",
+          "id": "om_f02220f4c1",
           "source": "Retail Dive",
           "lang": "en",
-          "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
-          "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
-          "postedAt": "2026-12-07T18:40:00.000Z"
+          "title": "Shoppers have kept debt in check. Will the holidays break that?",
+          "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
+          "postedAt": "2026-12-08T12:00:00.000Z"
         },
         {
-          "id": "om_4ef45c68a2",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "All Children’s Place stores to close despite $31M bid",
-          "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
-          "postedAt": "2026-12-07T17:09:00.000Z"
-        },
-        {
-          "id": "om_ad1e84565c",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "FullBeauty pushes for Destination XL merger",
-          "url": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
-          "postedAt": "2026-12-07T17:06:00.000Z"
-        },
-        {
-          "id": "om_b717e500c6",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Inside Ogilvy and CAA’s new platform for AI-generated celeb ads",
-          "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-07T17:00:00.000Z"
-        },
-        {
-          "id": "om_2501be58d7",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "At Home names Crate and Barrel, Paper Source vet as chief product officer",
-          "url": "https://www.retaildive.com/news/at-home-chief-product-officer-sandy-kortright/876556/",
-          "postedAt": "2026-12-07T16:58:00.000Z"
-        },
-        {
-          "id": "om_c53e61cea7",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Grove Collaborative at risk of NYSE delisting, again",
-          "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/",
-          "postedAt": "2026-12-07T16:50:00.000Z"
-        },
-        {
-          "id": "om_3e7efd24ac",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
-          "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-          "postedAt": "2026-12-07T15:51:24.000Z"
-        },
-        {
-          "id": "om_4aeebf2b84",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
-          "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
-          "postedAt": "2026-12-07T14:30:00.000Z"
-        },
-        {
-          "id": "om_7dc502d857",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
-          "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
-          "postedAt": "2026-12-07T14:00:00.000Z"
-        },
-        {
-          "id": "om_ca8bd1681e",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Consumer spending beyond the holidays",
-          "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
-          "postedAt": "2026-12-07T14:00:00.000Z"
-        },
-        {
-          "id": "om_ed312bb0bc",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
-          "url": "https://www.retaildive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876403/",
-          "postedAt": "2026-12-07T14:00:00.000Z"
-        },
-        {
-          "id": "om_2172797d90",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "How Hinge turns Gen Z dating insights into relatable campaigns",
-          "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
-          "postedAt": "2026-12-07T13:00:00.000Z"
-        },
-        {
-          "id": "om_229ce9bca0",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Morgan & Morgan expands monster sponsorship roster with Monster Jam truck",
-          "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-07T13:00:00.000Z"
-        },
-        {
-          "id": "om_d20096ca41",
+          "id": "om_082b307fbb",
           "source": "Adweek",
           "lang": "en",
-          "title": "Virtual Vanguard: Rebuilding the Marketing Team",
-          "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/",
-          "postedAt": "2026-12-07T12:31:53.000Z"
+          "title": "How Brands and Agencies Can Survive the Megamerger Era",
+          "url": "https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/",
+          "postedAt": "2026-12-08T11:15:52.000Z"
         },
         {
-          "id": "om_8c69173b5d",
+          "id": "om_cd593924b7",
           "source": "Adweek",
           "lang": "en",
-          "title": "Publicis’ Le Truc Taps Ex-Ogilvy PR CEO to Lead New Social and Creator Practice",
-          "url": "https://www.adweek.com/agencies/publicis-le-truc-taps-ex-ogilvy-pr-ceo-to-lead-new-social-and-creator-practice/",
-          "postedAt": "2026-12-07T12:26:21.000Z"
-        },
-        {
-          "id": "om_80f508073f",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Creators ARE the Media Now ft. Samantha Maltin",
-          "url": "https://www.adweek.com/brand-marketing/creators-are-the-media-now-ft-samantha-maltin/",
-          "postedAt": "2026-12-07T10:32:00.000Z"
-        },
-        {
-          "id": "om_2291b77c55",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Mindy Kaling Laughs Off Comments About Her GLP-1 Weight Loss in Ro’s New Campaign",
-          "url": "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign/",
-          "postedAt": "2026-12-07T10:00:00.000Z"
+          "title": "So You Want to Be a Human Brand in the Age of AI?",
+          "url": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
+          "postedAt": "2026-12-08T10:02:12.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-08T01:57:46.755Z",
+      "lastUpdated": "2026-12-08T23:31:01.691Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
