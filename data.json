@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-08T23:30:59.888Z",
+      "lastUpdated": "2026-12-09T11:16:33.226Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -435,7 +435,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-08T23:31:00.659Z",
+      "lastUpdated": "2026-12-09T11:16:34.336Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "15 fresh updates from the last 21 days"
@@ -527,6 +527,22 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_a766d64e86",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Marriott International Chooses Leo New York for Centennial Campaign",
+          "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
+          "postedAt": "2026-12-09T06:00:00.000Z"
+        },
+        {
+          "id": "om_bcdcec3001",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target & More",
+          "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+          "postedAt": "2026-12-09T06:00:00.000Z"
+        },
         {
           "id": "om_adc3f73161",
           "source": "Retail Dive",
@@ -670,26 +686,10 @@
           "title": "Shoppers have kept debt in check. Will the holidays break that?",
           "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/",
           "postedAt": "2026-12-08T12:00:00.000Z"
-        },
-        {
-          "id": "om_082b307fbb",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "How Brands and Agencies Can Survive the Megamerger Era",
-          "url": "https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/",
-          "postedAt": "2026-12-08T11:15:52.000Z"
-        },
-        {
-          "id": "om_cd593924b7",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "So You Want to Be a Human Brand in the Age of AI?",
-          "url": "https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/",
-          "postedAt": "2026-12-08T10:02:12.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-08T23:31:01.691Z",
+      "lastUpdated": "2026-12-09T11:16:36.019Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
