@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-10T02:58:21.096Z",
+      "lastUpdated": "2026-12-11T05:50:36.006Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -270,7 +270,7 @@
           "id": "en_pod_lenny_s_podcast_ac11a85276",
           "source": "Lenny's Podcast",
           "platform": "newsletter",
-          "topic": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "topic": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
           "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
           "postedAt": "2026-12-09T13:02:44.000Z"
         },
@@ -369,22 +369,6 @@
           "topic": "[Outliers] How to Persuade Like David Ogilvy",
           "url": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
           "postedAt": "2026-11-26T10:55:00.000Z"
-        },
-        {
-          "id": "en_pod_the_knowledge_project_2b0ab462bc",
-          "source": "The Knowledge Project",
-          "platform": "podcast",
-          "topic": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
-          "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
-          "postedAt": "2026-11-19T10:55:00.000Z"
-        },
-        {
-          "id": "en_pod_lex_fridman_podcast_a1b0f472af",
-          "source": "Lex Fridman Podcast",
-          "platform": "podcast",
-          "topic": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
-          "url": "https://lexfridman.com/larry-lawton/?utm_source=rss&utm_medium=rss&utm_campaign=larry-lawton",
-          "postedAt": "2026-11-19T04:37:34.000Z"
         }
       ],
       "books": [
@@ -435,10 +419,10 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-10T02:58:21.845Z",
+      "lastUpdated": "2026-12-11T05:50:36.487Z",
       "targetItems": 20,
       "freshnessDays": 21,
-      "freshCountLabel": "15 fresh updates from the last 21 days"
+      "freshCountLabel": "13 fresh updates from the last 21 days"
     },
     "overseaMarketing": {
       "title": "Oversea Marketing",
@@ -528,168 +512,168 @@
       },
       "articles": [
         {
-          "id": "om_f83fe81d2e",
-          "source": "Wired",
+          "id": "om_b4dbdc48ba",
+          "source": "TechCrunch",
           "lang": "en",
-          "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-          "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-          "postedAt": "2026-12-09T19:45:00.000Z"
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+          "postedAt": "2026-12-10T23:08:36.000Z"
         },
         {
-          "id": "om_85b9e58c02",
+          "id": "om_abdc8755d7",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Disney Names Rams Exec Jennifer Prince To New Commercial Partnerships Role",
+          "url": "https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/",
+          "postedAt": "2026-12-10T20:25:36.000Z"
+        },
+        {
+          "id": "om_d6b3cb86cd",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+          "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+          "postedAt": "2026-12-10T18:18:00.000Z"
+        },
+        {
+          "id": "om_c501741fd8",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
-          "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
-          "postedAt": "2026-12-09T19:40:00.000Z"
+          "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+          "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+          "postedAt": "2026-12-10T18:13:00.000Z"
         },
         {
-          "id": "om_953701d52b",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "J. Jill scales back store plans",
-          "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
-          "postedAt": "2026-12-09T17:29:00.000Z"
-        },
-        {
-          "id": "om_6ca58a4a22",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Lululemon CEO outlines ‘reset year’",
-          "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
-          "postedAt": "2026-12-09T17:25:00.000Z"
-        },
-        {
-          "id": "om_2164807d37",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
-          "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
-          "postedAt": "2026-12-09T17:15:00.000Z"
-        },
-        {
-          "id": "om_2a3ebe6864",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Best Buy Ads’ Chief Lisa Valentino Is Leaving, 2 Years Into Joining",
-          "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
-          "postedAt": "2026-12-09T16:02:41.000Z"
-        },
-        {
-          "id": "om_1ea9c07470",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
-          "url": "https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/",
-          "postedAt": "2026-12-09T15:48:00.000Z"
-        },
-        {
-          "id": "om_799997664d",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
-          "url": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-          "postedAt": "2026-12-09T15:07:00.000Z"
-        },
-        {
-          "id": "om_4490635ced",
+          "id": "om_56dde299cf",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
-          "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
-          "postedAt": "2026-12-09T14:49:00.000Z"
+          "title": "Sociable: YouTube launches platform insights dashboard",
+          "url": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
+          "postedAt": "2026-12-10T18:10:00.000Z"
         },
         {
-          "id": "om_a3a456b6e0",
-          "source": "Marketing Brew",
+          "id": "om_b748c79a59",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "The Vegas Golden Knights’ marketing aims to break tradition—and create new ones",
-          "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-09T14:05:34.000Z"
+          "title": "Meta Lab opens Mall of America experience",
+          "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
+          "postedAt": "2026-12-10T18:03:00.000Z"
         },
         {
-          "id": "om_486720c938",
-          "source": "Adweek",
+          "id": "om_cbe9b9c1a1",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "Lufthansa Group Brings More Ads to Its Passengers, Starting With the Most Affluent",
-          "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/",
-          "postedAt": "2026-12-09T12:47:50.000Z"
+          "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+          "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+          "postedAt": "2026-12-10T17:29:00.000Z"
         },
         {
-          "id": "om_79d2043068",
-          "source": "Adweek",
+          "id": "om_27ad12a271",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "Publicis Made an AI Holiday Action Movie in a Week, With a Wink at WPP",
-          "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
-          "postedAt": "2026-12-09T08:40:16.000Z"
+          "title": "Retail crime bill advances as part of military spending authorization",
+          "url": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/",
+          "postedAt": "2026-12-10T17:24:00.000Z"
         },
         {
-          "id": "om_a766d64e86",
-          "source": "Adweek",
+          "id": "om_9e70a6c6e0",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "Marriott International Chooses Leo New York for Centennial Campaign",
-          "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
-          "postedAt": "2026-12-09T06:00:00.000Z"
+          "title": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
+          "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/",
+          "postedAt": "2026-12-10T17:08:00.000Z"
         },
         {
-          "id": "om_bcdcec3001",
-          "source": "Adweek",
+          "id": "om_aeb0571a01",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target & More",
-          "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
-          "postedAt": "2026-12-09T06:00:00.000Z"
+          "title": "Lovesac ignites turnaround plan aiming to restore competitive value",
+          "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
+          "postedAt": "2026-12-10T17:02:00.000Z"
         },
         {
-          "id": "om_9236be571f",
+          "id": "om_d0eafb0285",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+          "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+          "postedAt": "2026-12-10T17:00:00.000Z"
+        },
+        {
+          "id": "om_4ba2d88da7",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Petco has been barking up the wrong tree",
+          "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/",
+          "postedAt": "2026-12-10T16:27:00.000Z"
+        },
+        {
+          "id": "om_58374b3051",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "The Farmer’s Dog doubles down on sports marketing with WNBA’s A’ja Wilson",
-          "url": "https://www.marketingdive.com/news/the-farmers-dog-doubles-down-on-sports-marketing-with-wnbas-aja-wilson/876766/",
-          "postedAt": "2026-12-08T22:02:20.000Z"
+          "title": "Dove Men sets Super Bowl return as it mounts brand refresh",
+          "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
+          "postedAt": "2026-12-10T15:41:00.000Z"
         },
         {
-          "id": "om_adc3f73161",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Lululemon plots footwear exit as revenue plummets 9%",
-          "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
-          "postedAt": "2026-12-08T21:38:00.000Z"
-        },
-        {
-          "id": "om_8ccee66117",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Why ShopMy pared down its paid media strategy",
-          "url": "https://www.marketingbrew.com/stories/shopmy-paid-media-strategy-experiential-holiday-market?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-08T19:29:45.000Z"
-        },
-        {
-          "id": "om_88d9b5a5d6",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "DSW stumbles as consumers drag their feet",
-          "url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
-          "postedAt": "2026-12-08T17:32:00.000Z"
-        },
-        {
-          "id": "om_e328c05589",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
-          "url": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
-          "postedAt": "2026-12-08T17:23:00.000Z"
-        },
-        {
-          "id": "om_5161634460",
+          "id": "om_6879e18319",
           "source": "Adweek",
           "lang": "en",
-          "title": "From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities",
-          "url": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
-          "postedAt": "2026-12-08T16:15:51.000Z"
+          "title": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty",
+          "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/",
+          "postedAt": "2026-12-10T14:57:34.000Z"
+        },
+        {
+          "id": "om_94ab304f69",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
+          "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
+          "postedAt": "2026-12-10T14:00:00.000Z"
+        },
+        {
+          "id": "om_74e9bd232f",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Shoppers Can Now Buy Directly Within YouTube Ads",
+          "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
+          "postedAt": "2026-12-10T13:49:21.000Z"
+        },
+        {
+          "id": "om_73ab753832",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+          "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+          "postedAt": "2026-12-10T12:33:38.000Z"
+        },
+        {
+          "id": "om_88c8f79a2b",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "More Media Companies Piling In Gives Creators the Upper Hand",
+          "url": "https://www.adweek.com/media/everyone-creator-company-now/",
+          "postedAt": "2026-12-10T12:09:45.000Z"
+        },
+        {
+          "id": "om_35d79252c1",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "7 Branded Entertainment Projects Worth Watching From 2026",
+          "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/",
+          "postedAt": "2026-12-10T11:20:22.000Z"
+        },
+        {
+          "id": "om_03a18cf323",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Dove Men Returns to Super Bowl For the First Time in 12 Years",
+          "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/",
+          "postedAt": "2026-12-10T06:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-10T02:58:22.707Z",
+      "lastUpdated": "2026-12-11T05:50:37.299Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
