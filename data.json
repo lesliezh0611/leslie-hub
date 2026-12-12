@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-11T05:50:36.006Z",
+      "lastUpdated": "2026-12-12T05:51:20.579Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_72623e6516",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+          "postedAt": "2026-12-11T19:15:38.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_ac11a85276",
           "source": "Lenny's Podcast",
@@ -355,14 +363,6 @@
           "postedAt": "2026-11-30T13:04:13.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_ac63da5907",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "Coding is solved—now what do we do? | Simon Willison",
-          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-          "postedAt": "2026-11-29T13:31:32.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_313fd7d788",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-11T05:50:36.487Z",
+      "lastUpdated": "2026-12-12T05:51:21.286Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,28 +512,116 @@
       },
       "articles": [
         {
+          "id": "om_d70a431987",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Inside Ritual’s push into perimenopause products",
+          "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-11T17:10:43.000Z"
+        },
+        {
+          "id": "om_a30ba924fe",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+          "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
+          "postedAt": "2026-12-11T17:04:00.000Z"
+        },
+        {
+          "id": "om_01d5263050",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Coworking with Jonathan Chanti",
+          "url": "https://www.marketingbrew.com/stories/coworking-with-jonathan-chanti?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-11T16:32:30.000Z"
+        },
+        {
+          "id": "om_cdef0e7ade",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
+          "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+          "postedAt": "2026-12-11T16:31:03.000Z"
+        },
+        {
+          "id": "om_ff42b3ff48",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+          "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+          "postedAt": "2026-12-11T15:53:00.000Z"
+        },
+        {
+          "id": "om_a2efd7d68b",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+          "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-11T15:45:52.000Z"
+        },
+        {
+          "id": "om_133ab9830e",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+          "url": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
+          "postedAt": "2026-12-11T15:41:00.000Z"
+        },
+        {
+          "id": "om_8189728beb",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
+          "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
+          "postedAt": "2026-12-11T15:23:00.000Z"
+        },
+        {
+          "id": "om_0711b8853c",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Callen’s Renan Molin Designs Campaigns and Backpacks",
+          "url": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/",
+          "postedAt": "2026-12-11T15:02:29.000Z"
+        },
+        {
+          "id": "om_ae8fbf30a6",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
+          "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+          "postedAt": "2026-12-11T13:00:00.000Z"
+        },
+        {
+          "id": "om_9bcf15ef17",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
+          "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
+          "postedAt": "2026-12-11T12:47:23.000Z"
+        },
+        {
+          "id": "om_d0f8e5c5d6",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
+          "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
+          "postedAt": "2026-12-11T12:30:38.000Z"
+        },
+        {
+          "id": "om_8ec29a1a13",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience",
+          "url": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/",
+          "postedAt": "2026-12-11T10:00:00.000Z"
+        },
+        {
           "id": "om_b4dbdc48ba",
           "source": "TechCrunch",
           "lang": "en",
           "title": "It shouldn’t be this easy to launch an online smear campaign",
           "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
           "postedAt": "2026-12-10T23:08:36.000Z"
-        },
-        {
-          "id": "om_abdc8755d7",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Disney Names Rams Exec Jennifer Prince To New Commercial Partnerships Role",
-          "url": "https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/",
-          "postedAt": "2026-12-10T20:25:36.000Z"
-        },
-        {
-          "id": "om_d6b3cb86cd",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
-          "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
-          "postedAt": "2026-12-10T18:18:00.000Z"
         },
         {
           "id": "om_c501741fd8",
@@ -582,98 +670,10 @@
           "title": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
           "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/",
           "postedAt": "2026-12-10T17:08:00.000Z"
-        },
-        {
-          "id": "om_aeb0571a01",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Lovesac ignites turnaround plan aiming to restore competitive value",
-          "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
-          "postedAt": "2026-12-10T17:02:00.000Z"
-        },
-        {
-          "id": "om_d0eafb0285",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-          "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-          "postedAt": "2026-12-10T17:00:00.000Z"
-        },
-        {
-          "id": "om_4ba2d88da7",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Petco has been barking up the wrong tree",
-          "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/",
-          "postedAt": "2026-12-10T16:27:00.000Z"
-        },
-        {
-          "id": "om_58374b3051",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Dove Men sets Super Bowl return as it mounts brand refresh",
-          "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
-          "postedAt": "2026-12-10T15:41:00.000Z"
-        },
-        {
-          "id": "om_6879e18319",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty",
-          "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/",
-          "postedAt": "2026-12-10T14:57:34.000Z"
-        },
-        {
-          "id": "om_94ab304f69",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
-          "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
-          "postedAt": "2026-12-10T14:00:00.000Z"
-        },
-        {
-          "id": "om_74e9bd232f",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Shoppers Can Now Buy Directly Within YouTube Ads",
-          "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
-          "postedAt": "2026-12-10T13:49:21.000Z"
-        },
-        {
-          "id": "om_73ab753832",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
-          "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
-          "postedAt": "2026-12-10T12:33:38.000Z"
-        },
-        {
-          "id": "om_88c8f79a2b",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "More Media Companies Piling In Gives Creators the Upper Hand",
-          "url": "https://www.adweek.com/media/everyone-creator-company-now/",
-          "postedAt": "2026-12-10T12:09:45.000Z"
-        },
-        {
-          "id": "om_35d79252c1",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "7 Branded Entertainment Projects Worth Watching From 2026",
-          "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/",
-          "postedAt": "2026-12-10T11:20:22.000Z"
-        },
-        {
-          "id": "om_03a18cf323",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Dove Men Returns to Super Bowl For the First Time in 12 Years",
-          "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/",
-          "postedAt": "2026-12-10T06:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-11T05:50:37.299Z",
+      "lastUpdated": "2026-12-12T05:51:22.144Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
