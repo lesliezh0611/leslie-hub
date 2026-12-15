@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-14T03:44:59.622Z",
+      "lastUpdated": "2026-12-15T10:03:04.350Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_ffa64231a9",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "postedAt": "2026-12-14T16:01:57.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_f3b9150808",
           "source": "Lenny's Podcast",
@@ -355,14 +363,6 @@
           "postedAt": "2026-12-01T22:43:29.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_efd89cc739",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "Be brief. Be brilliant. Be gone.",
-          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-          "postedAt": "2026-12-01T14:03:50.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_313fd7d788",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-14T03:45:00.588Z",
+      "lastUpdated": "2026-12-15T10:03:04.926Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,168 +512,168 @@
       },
       "articles": [
         {
-          "id": "om_d70a431987",
+          "id": "om_21417bd02f",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "TikTok expands its partnership with Disney",
+          "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/",
+          "postedAt": "2026-12-14T23:06:17.000Z"
+        },
+        {
+          "id": "om_0c460222c9",
+          "source": "The Verge",
+          "lang": "en",
+          "title": "One label is about to change how you shop online",
+          "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+          "postedAt": "2026-12-14T19:41:50.000Z"
+        },
+        {
+          "id": "om_c403e3a510",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "LinkedIn shares insights into B2B content marketing",
+          "url": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/",
+          "postedAt": "2026-12-14T19:23:34.000Z"
+        },
+        {
+          "id": "om_827379ded9",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Disney+ will soon include TikTok videos from fans and creators",
+          "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+          "postedAt": "2026-12-14T18:17:53.000Z"
+        },
+        {
+          "id": "om_379f25ae0c",
+          "source": "Wired",
+          "lang": "en",
+          "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+          "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+          "postedAt": "2026-12-14T18:03:33.000Z"
+        },
+        {
+          "id": "om_423df35cb9",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Holiday spending is up, thanks to lower-income shoppers",
+          "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
+          "postedAt": "2026-12-14T17:28:00.000Z"
+        },
+        {
+          "id": "om_e3aaedcc96",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Depop CEO is out",
+          "url": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/",
+          "postedAt": "2026-12-14T17:15:00.000Z"
+        },
+        {
+          "id": "om_a98b2db546",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "Inside Ritual’s push into perimenopause products",
-          "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-11T17:10:43.000Z"
+          "title": "From field to court: Why Modelo is doubling down on college basketball",
+          "url": "https://www.marketingbrew.com/stories/modelo-college-football-basketball-ncaa?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-14T17:00:00.000Z"
         },
         {
-          "id": "om_a30ba924fe",
+          "id": "om_b50abba527",
           "source": "Retail Dive",
           "lang": "en",
-          "title": "Beauty, apparel set to win with last-minute holiday shoppers",
-          "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
-          "postedAt": "2026-12-11T17:04:00.000Z"
+          "title": "NRF increases focus on agentic commerce public policy",
+          "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
+          "postedAt": "2026-12-14T16:53:00.000Z"
         },
         {
-          "id": "om_01d5263050",
+          "id": "om_cc38dd0b1a",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Stitch Fix gains from weight-loss boom, but is it enough?",
+          "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077/",
+          "postedAt": "2026-12-14T16:12:00.000Z"
+        },
+        {
+          "id": "om_8fa2843f8d",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Publicis’ new practice takes on fusion of earned influence, AI search",
+          "url": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
+          "postedAt": "2026-12-14T16:10:00.000Z"
+        },
+        {
+          "id": "om_02c7b3c92f",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
+          "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/",
+          "postedAt": "2026-12-14T15:00:00.000Z"
+        },
+        {
+          "id": "om_533446c2b1",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "State Farm’s talking stanchion pad returns to support basketball marketing",
+          "url": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
+          "postedAt": "2026-12-14T14:50:04.000Z"
+        },
+        {
+          "id": "om_ef60deeb3e",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Dollar General’s SKU cuts hit 1,600",
+          "url": "https://www.retaildive.com/news/dollar-generals-sku-cuts-hit-1600/876797/",
+          "postedAt": "2026-12-14T14:00:00.000Z"
+        },
+        {
+          "id": "om_a3b8af8f2c",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How marketers can optimize their creator marketing strategies in 2027",
+          "url": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
+          "postedAt": "2026-12-14T13:00:00.000Z"
+        },
+        {
+          "id": "om_904e50df6e",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Why Most Brand Rules Are Made Up ft. Hanna Andersson’s Grace Wong",
+          "url": "https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/",
+          "postedAt": "2026-12-14T11:09:14.000Z"
+        },
+        {
+          "id": "om_bc621bfb69",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Marketing’s next advantage is better decisions and AI alone won’t make them",
+          "url": "https://www.marketingdive.com/spons/marketings-next-advantage-is-better-decisions-and-ai-alone-wont-make-them/876495/",
+          "postedAt": "2026-12-14T10:00:00.000Z"
+        },
+        {
+          "id": "om_358bcfef04",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "6 email marketing trends that will define 2027",
+          "url": "https://www.marketingdive.com/spons/6-email-marketing-trends-that-will-define-2027/877131/",
+          "postedAt": "2026-12-14T10:00:00.000Z"
+        },
+        {
+          "id": "om_7511d1f9af",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "Coworking with Jonathan Chanti",
-          "url": "https://www.marketingbrew.com/stories/coworking-with-jonathan-chanti?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-11T16:32:30.000Z"
+          "title": "Have we hit peak branded Advent calendar, or is there room to innovate?",
+          "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-14T10:00:00.000Z"
         },
         {
-          "id": "om_cdef0e7ade",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
-          "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
-          "postedAt": "2026-12-11T16:31:03.000Z"
-        },
-        {
-          "id": "om_ff42b3ff48",
+          "id": "om_8f8b937636",
           "source": "Retail Dive",
           "lang": "en",
-          "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
-          "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
-          "postedAt": "2026-12-11T15:53:00.000Z"
-        },
-        {
-          "id": "om_a2efd7d68b",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
-          "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-11T15:45:52.000Z"
-        },
-        {
-          "id": "om_133ab9830e",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
-          "url": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
-          "postedAt": "2026-12-11T15:41:00.000Z"
-        },
-        {
-          "id": "om_8189728beb",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
-          "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
-          "postedAt": "2026-12-11T15:23:00.000Z"
-        },
-        {
-          "id": "om_0711b8853c",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Callen’s Renan Molin Designs Campaigns and Backpacks",
-          "url": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/",
-          "postedAt": "2026-12-11T15:02:29.000Z"
-        },
-        {
-          "id": "om_ae8fbf30a6",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
-          "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
-          "postedAt": "2026-12-11T13:00:00.000Z"
-        },
-        {
-          "id": "om_9bcf15ef17",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
-          "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
-          "postedAt": "2026-12-11T12:47:23.000Z"
-        },
-        {
-          "id": "om_d0f8e5c5d6",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
-          "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
-          "postedAt": "2026-12-11T12:30:38.000Z"
-        },
-        {
-          "id": "om_8ec29a1a13",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience",
-          "url": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/",
-          "postedAt": "2026-12-11T10:00:00.000Z"
-        },
-        {
-          "id": "om_c501741fd8",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
-          "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
-          "postedAt": "2026-12-10T18:13:00.000Z"
-        },
-        {
-          "id": "om_56dde299cf",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Sociable: YouTube launches platform insights dashboard",
-          "url": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
-          "postedAt": "2026-12-10T18:10:00.000Z"
-        },
-        {
-          "id": "om_b748c79a59",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Meta Lab opens Mall of America experience",
-          "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
-          "postedAt": "2026-12-10T18:03:00.000Z"
-        },
-        {
-          "id": "om_cbe9b9c1a1",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Lowe’s to sell appliances on Walmart’s marketplace",
-          "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
-          "postedAt": "2026-12-10T17:29:00.000Z"
-        },
-        {
-          "id": "om_27ad12a271",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Retail crime bill advances as part of military spending authorization",
-          "url": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/",
-          "postedAt": "2026-12-10T17:24:00.000Z"
-        },
-        {
-          "id": "om_9e70a6c6e0",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
-          "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/",
-          "postedAt": "2026-12-10T17:08:00.000Z"
-        },
-        {
-          "id": "om_aeb0571a01",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Lovesac ignites turnaround plan aiming to restore competitive value",
-          "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
-          "postedAt": "2026-12-10T17:02:00.000Z"
+          "title": "Why retail is positioned to win the flexible credential opportunity",
+          "url": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-3/876466/",
+          "postedAt": "2026-12-14T10:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-14T03:45:02.827Z",
+      "lastUpdated": "2026-12-15T10:03:05.785Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
