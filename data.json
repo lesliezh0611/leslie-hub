@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-16T05:55:40.658Z",
+      "lastUpdated": "2026-12-16T21:01:12.142Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-16T05:55:41.123Z",
+      "lastUpdated": "2026-12-16T21:01:13.271Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,6 +512,94 @@
       },
       "articles": [
         {
+          "id": "om_7ea2c8597d",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "‘Dune: Part Three’ is shaping up to be the blockbuster brand partner of the year",
+          "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-16T17:00:16.000Z"
+        },
+        {
+          "id": "om_d632376261",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+          "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
+          "postedAt": "2026-12-16T15:37:00.000Z"
+        },
+        {
+          "id": "om_0315adeefa",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Why Rocket created a podcast to meet the needs of consumers and LLMs",
+          "url": "https://www.marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931/",
+          "postedAt": "2026-12-16T15:15:00.000Z"
+        },
+        {
+          "id": "om_2e560c2a47",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The Controversial Business Leader Take: Stop Leading With Marketing ft. TIAA’s Micky Onvural",
+          "url": "https://www.adweek.com/brand-marketing/the-controversial-business-leader-take-stop-leading-with-marketing-ft-tiaas-micky-onvural/",
+          "postedAt": "2026-12-16T14:58:08.000Z"
+        },
+        {
+          "id": "om_df2fb08c2c",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "postedAt": "2026-12-16T14:00:00.000Z"
+        },
+        {
+          "id": "om_85fba63635",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Philippe Krakowsky Resigns From Omnicom One Year After IPG Acquisition",
+          "url": "https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/",
+          "postedAt": "2026-12-16T13:07:42.000Z"
+        },
+        {
+          "id": "om_72ba7da1a7",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Business leaders see the value of agencies. But they still plan to put them in review: report",
+          "url": "https://www.marketingbrew.com/stories/business-leaders-agencies-harris-poll-4as-research?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-16T13:00:00.000Z"
+        },
+        {
+          "id": "om_f2b8daafa5",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "When brands think consumers don’t have options, customer experience suffers",
+          "url": "https://www.marketingdive.com/news/when-brands-think-consumers-dont-have-options-customer-experience-suffers/886022/",
+          "postedAt": "2026-12-16T12:00:00.000Z"
+        },
+        {
+          "id": "om_61f35e777c",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Sam’s Club Debuts In-Store Ad Units, Meta Retargeting",
+          "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/",
+          "postedAt": "2026-12-16T10:00:00.000Z"
+        },
+        {
+          "id": "om_06dfff86a2",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Jennifer Lawrence made a Mes. Now what?",
+          "url": "https://www.marketingbrew.com/stories/jennifer-lawrence-mes-celeb-beauty-brand-steps-to-success?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-16T10:00:00.000Z"
+        },
+        {
+          "id": "om_1b0037f316",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "AppLovin Makes $1.5B Binding Cash Offer for Criteo",
+          "url": "https://www.adweek.com/commerce/applovin-makes-15b-binding-cash-offer-for-criteo/",
+          "postedAt": "2026-12-16T09:44:25.000Z"
+        },
+        {
           "id": "om_49c3c37a8b",
           "source": "Social Media Today",
           "lang": "en",
@@ -552,12 +640,12 @@
           "postedAt": "2026-12-15T15:22:00.000Z"
         },
         {
-          "id": "om_8643ed4453",
-          "source": "Adweek",
+          "id": "om_5f4af25b77",
+          "source": "Marketing Dive",
           "lang": "en",
-          "title": "Dollar General Brings Ads to Screens Near Its Stores",
-          "url": "https://www.adweek.com/commerce/dollar-general-brings-ads-to-screens-near-its-stores/",
-          "postedAt": "2026-12-15T15:09:36.000Z"
+          "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
+          "url": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
+          "postedAt": "2026-12-15T15:00:00.000Z"
         },
         {
           "id": "om_fce4d4465a",
@@ -568,22 +656,6 @@
           "postedAt": "2026-12-15T15:00:00.000Z"
         },
         {
-          "id": "om_5f4af25b77",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
-          "url": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
-          "postedAt": "2026-12-15T15:00:00.000Z"
-        },
-        {
-          "id": "om_bd5c7ad2fc",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "How Whatnot, TikTok Shop, and QVC Are Turning Livestreams Into Sales",
-          "url": "https://www.adweek.com/commerce/how-whatnot-tiktok-shop-and-qvc-are-turning-livestreams-into-sales/",
-          "postedAt": "2026-12-15T14:07:23.000Z"
-        },
-        {
           "id": "om_62685a5702",
           "source": "Retail Dive",
           "lang": "en",
@@ -592,88 +664,16 @@
           "postedAt": "2026-12-15T12:30:00.000Z"
         },
         {
-          "id": "om_f3d2f0f7ac",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Unilever Puts $5.6 Billion Global Media Account Up For Review",
-          "url": "https://www.adweek.com/agencies/unilever-puts-56-billion-global-media-account-up-for-review/",
-          "postedAt": "2026-12-15T12:04:37.000Z"
-        },
-        {
-          "id": "om_27c98c3acd",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Glow Recipe Goes Wide With Ulta as Shoppers Demand Skincare Science",
-          "url": "https://www.adweek.com/brand-marketing/glow-recipe-goes-wide-with-ulta-as-shoppers-demand-skincare-science/",
-          "postedAt": "2026-12-15T11:48:53.000Z"
-        },
-        {
-          "id": "om_298d4fd2ce",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It.",
-          "url": "https://www.adweek.com/commerce/75-of-marketers-say-ai-agents-will-reshape-shopping-by-2028-only-4-have-built-for-it/",
-          "postedAt": "2026-12-15T10:39:43.000Z"
-        },
-        {
-          "id": "om_60bec00d54",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Creator Marketing Firm Devotion Lands $6M From VMG as ARR Passes $15M",
-          "url": "https://www.adweek.com/agencies/devotion-million-investment-vmg/",
-          "postedAt": "2026-12-15T09:00:00.000Z"
-        },
-        {
           "id": "om_21417bd02f",
           "source": "Social Media Today",
           "lang": "en",
           "title": "TikTok expands its partnership with Disney",
           "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/",
           "postedAt": "2026-12-14T23:06:17.000Z"
-        },
-        {
-          "id": "om_c403e3a510",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "LinkedIn shares insights into B2B content marketing",
-          "url": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/",
-          "postedAt": "2026-12-14T19:23:34.000Z"
-        },
-        {
-          "id": "om_379f25ae0c",
-          "source": "Wired",
-          "lang": "en",
-          "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
-          "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
-          "postedAt": "2026-12-14T18:03:33.000Z"
-        },
-        {
-          "id": "om_423df35cb9",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Holiday spending is up, thanks to lower-income shoppers",
-          "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
-          "postedAt": "2026-12-14T17:28:00.000Z"
-        },
-        {
-          "id": "om_e3aaedcc96",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Depop CEO is out",
-          "url": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/",
-          "postedAt": "2026-12-14T17:15:00.000Z"
-        },
-        {
-          "id": "om_a98b2db546",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "From field to court: Why Modelo is doubling down on college basketball",
-          "url": "https://www.marketingbrew.com/stories/modelo-college-football-basketball-ncaa?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-14T17:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-16T05:55:41.787Z",
+      "lastUpdated": "2026-12-16T21:01:14.648Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
