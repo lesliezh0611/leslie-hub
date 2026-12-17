@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-17T05:48:56.536Z",
+      "lastUpdated": "2026-12-17T17:54:40.337Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_the_knowledge_project_2a1981fee8",
+          "source": "The Knowledge Project",
+          "platform": "podcast",
+          "topic": "Year In Review: The Knowledge Project",
+          "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+          "postedAt": "2026-12-17T10:55:00.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_343b01aaba",
           "source": "Lenny's Podcast",
@@ -361,14 +369,6 @@
           "topic": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
           "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
           "postedAt": "2026-12-01T22:43:29.000Z"
-        },
-        {
-          "id": "en_pod_the_knowledge_project_313fd7d788",
-          "source": "The Knowledge Project",
-          "platform": "podcast",
-          "topic": "[Outliers] How to Persuade Like David Ogilvy",
-          "url": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
-          "postedAt": "2026-11-26T10:55:00.000Z"
         }
       ],
       "books": [
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-17T05:48:57.167Z",
+      "lastUpdated": "2026-12-17T17:54:41.229Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,6 +512,150 @@
       },
       "articles": [
         {
+          "id": "om_164789e5df",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "NRF: Super Saturday will set record-breaking numbers",
+          "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+          "postedAt": "2026-12-17T17:16:00.000Z"
+        },
+        {
+          "id": "om_11b7ab5d44",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+          "postedAt": "2026-12-17T17:13:00.000Z"
+        },
+        {
+          "id": "om_cfe72bc885",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Gap Inc. lays off 124 corporate employees",
+          "url": "https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
+          "postedAt": "2026-12-17T16:54:00.000Z"
+        },
+        {
+          "id": "om_6ab02503ed",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Kohl’s makes bid for last-minute holiday shoppers",
+          "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
+          "postedAt": "2026-12-17T16:36:00.000Z"
+        },
+        {
+          "id": "om_a89b8bece1",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Sociable: TikTok adds AI-powered promotions agent",
+          "url": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
+          "postedAt": "2026-12-17T16:28:00.000Z"
+        },
+        {
+          "id": "om_292ba51d10",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
+          "url": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
+          "postedAt": "2026-12-17T15:45:00.000Z"
+        },
+        {
+          "id": "om_a9b9fc6471",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
+          "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
+          "postedAt": "2026-12-17T15:45:00.000Z"
+        },
+        {
+          "id": "om_f14834cb4e",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Nostalgia and needle drops: Inside the marketing campaign for ‘The Body’",
+          "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-17T15:32:51.000Z"
+        },
+        {
+          "id": "om_0d24db0af1",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Walmart weds creator network, Connect to turn social content into ads",
+          "url": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/",
+          "postedAt": "2026-12-17T15:31:00.000Z"
+        },
+        {
+          "id": "om_68b2281ef8",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+          "postedAt": "2026-12-17T15:14:50.000Z"
+        },
+        {
+          "id": "om_1cb39447e6",
+          "source": "Wired",
+          "lang": "en",
+          "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+          "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+          "postedAt": "2026-12-17T13:10:27.000Z"
+        },
+        {
+          "id": "om_08f2e8ddc0",
+          "source": "The Verge",
+          "lang": "en",
+          "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+          "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+          "postedAt": "2026-12-17T13:07:21.000Z"
+        },
+        {
+          "id": "om_73548c5563",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Disney’s ‘Avengers: Doomsday’ assembled the world’s mightiest brands",
+          "url": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/",
+          "postedAt": "2026-12-17T13:00:00.000Z"
+        },
+        {
+          "id": "om_05f493cd23",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How household cleaning brand Blueland is taking on Unilever, Clorox",
+          "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
+          "postedAt": "2026-12-17T13:00:00.000Z"
+        },
+        {
+          "id": "om_55593e1f7b",
+          "source": "Wired",
+          "lang": "en",
+          "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+          "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+          "postedAt": "2026-12-17T11:45:00.000Z"
+        },
+        {
+          "id": "om_a108af2829",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
+          "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "id": "om_bcc71e3d25",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The Most Effective Ads of 2026, According to EDO",
+          "url": "https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/",
+          "postedAt": "2026-12-17T06:00:00.000Z"
+        },
+        {
+          "id": "om_9d5bef887b",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "Meta shares early holiday shopping data from Adobe Analytics",
+          "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/",
+          "postedAt": "2026-12-17T02:21:08.000Z"
+        },
+        {
           "id": "om_fee296bf71",
           "source": "TechCrunch",
           "lang": "en",
@@ -526,154 +670,10 @@
           "title": "Tinder CMO Unmatches With Dating App After 4 Years",
           "url": "https://www.adweek.com/brand-marketing/tinder-cmo-unmatches-with-dating-app-after-4-years/",
           "postedAt": "2026-12-16T18:20:24.000Z"
-        },
-        {
-          "id": "om_7ea2c8597d",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "‘Dune: Part Three’ is shaping up to be the blockbuster brand partner of the year",
-          "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-16T17:00:16.000Z"
-        },
-        {
-          "id": "om_f395e50b3c",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Retail Media Is Entering Its Differentiation Era",
-          "url": "https://www.adweek.com/brand-marketing/retail-media-is-entering-its-differentiation-era/",
-          "postedAt": "2026-12-16T16:48:47.000Z"
-        },
-        {
-          "id": "om_d632376261",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
-          "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
-          "postedAt": "2026-12-16T15:37:00.000Z"
-        },
-        {
-          "id": "om_0315adeefa",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Why Rocket created a podcast to meet the needs of consumers and LLMs",
-          "url": "https://www.marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931/",
-          "postedAt": "2026-12-16T15:15:00.000Z"
-        },
-        {
-          "id": "om_2e560c2a47",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "The Controversial Business Leader Take: Stop Leading With Marketing ft. TIAA’s Micky Onvural",
-          "url": "https://www.adweek.com/brand-marketing/the-controversial-business-leader-take-stop-leading-with-marketing-ft-tiaas-micky-onvural/",
-          "postedAt": "2026-12-16T14:58:08.000Z"
-        },
-        {
-          "id": "om_85fba63635",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Philippe Krakowsky Resigns From Omnicom One Year After IPG Acquisition",
-          "url": "https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/",
-          "postedAt": "2026-12-16T13:07:42.000Z"
-        },
-        {
-          "id": "om_72ba7da1a7",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Business leaders see the value of agencies. But they still plan to put them in review: report",
-          "url": "https://www.marketingbrew.com/stories/business-leaders-agencies-harris-poll-4as-research?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-16T13:00:00.000Z"
-        },
-        {
-          "id": "om_f2b8daafa5",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "When brands think consumers don’t have options, customer experience suffers",
-          "url": "https://www.marketingdive.com/news/when-brands-think-consumers-dont-have-options-customer-experience-suffers/886022/",
-          "postedAt": "2026-12-16T12:00:00.000Z"
-        },
-        {
-          "id": "om_61f35e777c",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Sam’s Club Debuts In-Store Ad Units, Meta Retargeting",
-          "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/",
-          "postedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "id": "om_06dfff86a2",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Jennifer Lawrence made a Mes. Now what?",
-          "url": "https://www.marketingbrew.com/stories/jennifer-lawrence-mes-celeb-beauty-brand-steps-to-success?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "id": "om_49c3c37a8b",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok adds AI-powered promotions agent",
-          "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/",
-          "postedAt": "2026-12-15T22:34:16.000Z"
-        },
-        {
-          "id": "om_1611bba515",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Brace yourself for mascot cannibalism at this year’s Pop-Tarts Bowl",
-          "url": "https://www.marketingbrew.com/stories/pop-tarts-bowl-mascot-cannibalism-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-15T16:26:13.000Z"
-        },
-        {
-          "id": "om_0bbc9beeb6",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
-          "url": "https://www.retaildive.com/news/mattel-evolution-toymaker-entertainment-company-fandoms/877246/",
-          "postedAt": "2026-12-15T15:30:58.000Z"
-        },
-        {
-          "id": "om_e646ff9238",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "General Mills names new CMO as lines between culture, commerce blur",
-          "url": "https://www.marketingdive.com/news/general-mills-names-new-cmo-as-lines-between-culture-commerce-blur/877335/",
-          "postedAt": "2026-12-15T15:22:00.000Z"
-        },
-        {
-          "id": "om_1800f5688f",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-          "url": "https://www.retaildive.com/news/victorias-secret-freight-costs-rise-q3/877201/",
-          "postedAt": "2026-12-15T15:22:00.000Z"
-        },
-        {
-          "id": "om_fce4d4465a",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Corona boosts nonalcoholic brand with Dry January snail mail club",
-          "url": "https://www.marketingdive.com/news/corona-boosts-non-alcoholic-brand-with-dry-january-snail-mail-club/877277/",
-          "postedAt": "2026-12-15T15:00:00.000Z"
-        },
-        {
-          "id": "om_5f4af25b77",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
-          "url": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
-          "postedAt": "2026-12-15T15:00:00.000Z"
-        },
-        {
-          "id": "om_62685a5702",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Build-A-Bear’s plan to break out of a slump? More experiential retail",
-          "url": "https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178/",
-          "postedAt": "2026-12-15T12:30:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-17T05:48:58.086Z",
+      "lastUpdated": "2026-12-17T17:54:42.197Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
