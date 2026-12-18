@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-17T17:54:40.337Z",
+      "lastUpdated": "2026-12-18T05:18:12.382Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-17T17:54:41.229Z",
+      "lastUpdated": "2026-12-18T05:18:13.005Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,6 +512,38 @@
       },
       "articles": [
         {
+          "id": "om_8141be73a5",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Some of the most popular sports posts of 2026",
+          "url": "https://www.marketingbrew.com/stories/most-popular-sports-posts-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-17T21:47:47.000Z"
+        },
+        {
+          "id": "om_50fd086858",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Fake content and ‘jumping on the brandwagon’: The most overhyped marketing strategies of 2026, according to executives",
+          "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-17T21:46:05.000Z"
+        },
+        {
+          "id": "om_744e94a5fd",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Talking to customers and embracing imperfection: The most overlooked marketing strategies of 2026, according to executives",
+          "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-17T21:30:47.000Z"
+        },
+        {
+          "id": "om_6ee19beacb",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "postedAt": "2026-12-17T20:58:38.000Z"
+        },
+        {
           "id": "om_164789e5df",
           "source": "Retail Dive",
           "lang": "en",
@@ -584,28 +616,12 @@
           "postedAt": "2026-12-17T15:31:00.000Z"
         },
         {
-          "id": "om_68b2281ef8",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-          "postedAt": "2026-12-17T15:14:50.000Z"
-        },
-        {
           "id": "om_1cb39447e6",
           "source": "Wired",
           "lang": "en",
           "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
           "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
           "postedAt": "2026-12-17T13:10:27.000Z"
-        },
-        {
-          "id": "om_08f2e8ddc0",
-          "source": "The Verge",
-          "lang": "en",
-          "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-          "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-          "postedAt": "2026-12-17T13:07:21.000Z"
         },
         {
           "id": "om_73548c5563",
@@ -622,14 +638,6 @@
           "title": "How household cleaning brand Blueland is taking on Unilever, Clorox",
           "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
           "postedAt": "2026-12-17T13:00:00.000Z"
-        },
-        {
-          "id": "om_55593e1f7b",
-          "source": "Wired",
-          "lang": "en",
-          "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-          "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-          "postedAt": "2026-12-17T11:45:00.000Z"
         },
         {
           "id": "om_a108af2829",
@@ -656,14 +664,6 @@
           "postedAt": "2026-12-17T02:21:08.000Z"
         },
         {
-          "id": "om_fee296bf71",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-          "postedAt": "2026-12-17T01:25:21.000Z"
-        },
-        {
           "id": "om_68ec037d99",
           "source": "Adweek",
           "lang": "en",
@@ -673,7 +673,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-17T17:54:42.197Z",
+      "lastUpdated": "2026-12-18T05:18:13.851Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
