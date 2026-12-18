@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-18T05:18:12.382Z",
+      "lastUpdated": "2026-12-18T17:42:17.716Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-18T05:18:13.005Z",
+      "lastUpdated": "2026-12-18T17:42:18.277Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,6 +512,126 @@
       },
       "articles": [
         {
+          "id": "om_dfbb7d58b6",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Marketing Brew’s most-read stories of 2026",
+          "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T17:21:47.000Z"
+        },
+        {
+          "id": "om_48567e3785",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Why 2026 was the year of the handmade ad",
+          "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T17:00:03.000Z"
+        },
+        {
+          "id": "om_8c324d0f23",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Where are the holiday mall shoppers?",
+          "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/",
+          "postedAt": "2026-12-18T16:59:00.000Z"
+        },
+        {
+          "id": "om_93dc877b65",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Our favorite (and least favorite) brand collaborations of 2026",
+          "url": "https://www.marketingbrew.com/stories/our-favorite-and-least-favorite-brand-collaborations-of-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T16:43:43.000Z"
+        },
+        {
+          "id": "om_dd520329fc",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
+          "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/",
+          "postedAt": "2026-12-18T15:21:00.000Z"
+        },
+        {
+          "id": "om_f392270a94",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+          "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
+          "postedAt": "2026-12-18T15:00:00.000Z"
+        },
+        {
+          "id": "om_7b156f6b29",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Marketing salaries reflect AI premium: What the numbers say",
+          "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
+          "postedAt": "2026-12-18T14:56:00.000Z"
+        },
+        {
+          "id": "om_13efd73668",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
+          "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+          "postedAt": "2026-12-18T12:00:11.000Z"
+        },
+        {
+          "id": "om_0b4089596a",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "AI Is the New Holiday Tastemaker",
+          "url": "https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/",
+          "postedAt": "2026-12-18T11:14:21.000Z"
+        },
+        {
+          "id": "om_e1d5d374de",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "The social marketing trends that took over our feeds in 2026",
+          "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T10:00:00.000Z"
+        },
+        {
+          "id": "om_a6e098fc42",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
+          "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/",
+          "postedAt": "2026-12-18T06:52:29.000Z"
+        },
+        {
+          "id": "om_f5f4fb2de1",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026",
+          "url": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
+          "postedAt": "2026-12-18T06:00:00.000Z"
+        },
+        {
+          "id": "om_f25146e7e1",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT",
+          "url": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt/",
+          "postedAt": "2026-12-18T06:00:00.000Z"
+        },
+        {
+          "id": "om_6a4244056f",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "EU Commission levies $2B fine against TikTok",
+          "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
+          "postedAt": "2026-12-17T23:13:24.000Z"
+        },
+        {
+          "id": "om_eb72398eab",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "TikTok adds holiday personalization features",
+          "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
+          "postedAt": "2026-12-17T23:05:27.000Z"
+        },
+        {
           "id": "om_8141be73a5",
           "source": "Marketing Brew",
           "lang": "en",
@@ -550,130 +670,10 @@
           "title": "NRF: Super Saturday will set record-breaking numbers",
           "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
           "postedAt": "2026-12-17T17:16:00.000Z"
-        },
-        {
-          "id": "om_11b7ab5d44",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-          "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
-          "postedAt": "2026-12-17T17:13:00.000Z"
-        },
-        {
-          "id": "om_cfe72bc885",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Gap Inc. lays off 124 corporate employees",
-          "url": "https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
-          "postedAt": "2026-12-17T16:54:00.000Z"
-        },
-        {
-          "id": "om_6ab02503ed",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Kohl’s makes bid for last-minute holiday shoppers",
-          "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
-          "postedAt": "2026-12-17T16:36:00.000Z"
-        },
-        {
-          "id": "om_a89b8bece1",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Sociable: TikTok adds AI-powered promotions agent",
-          "url": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
-          "postedAt": "2026-12-17T16:28:00.000Z"
-        },
-        {
-          "id": "om_292ba51d10",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
-          "url": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
-          "postedAt": "2026-12-17T15:45:00.000Z"
-        },
-        {
-          "id": "om_a9b9fc6471",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
-          "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
-          "postedAt": "2026-12-17T15:45:00.000Z"
-        },
-        {
-          "id": "om_f14834cb4e",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Nostalgia and needle drops: Inside the marketing campaign for ‘The Body’",
-          "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-17T15:32:51.000Z"
-        },
-        {
-          "id": "om_0d24db0af1",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Walmart weds creator network, Connect to turn social content into ads",
-          "url": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/",
-          "postedAt": "2026-12-17T15:31:00.000Z"
-        },
-        {
-          "id": "om_1cb39447e6",
-          "source": "Wired",
-          "lang": "en",
-          "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-          "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-          "postedAt": "2026-12-17T13:10:27.000Z"
-        },
-        {
-          "id": "om_73548c5563",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "How Disney’s ‘Avengers: Doomsday’ assembled the world’s mightiest brands",
-          "url": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/",
-          "postedAt": "2026-12-17T13:00:00.000Z"
-        },
-        {
-          "id": "om_05f493cd23",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "How household cleaning brand Blueland is taking on Unilever, Clorox",
-          "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
-          "postedAt": "2026-12-17T13:00:00.000Z"
-        },
-        {
-          "id": "om_a108af2829",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "How Abercrombie & Fitch got real-life ‘Off Campus’ couple to play themselves in new holiday spot",
-          "url": "https://www.marketingbrew.com/stories/abercrombie-and-fitch-off-campus-couple-holiday-campaign?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "id": "om_bcc71e3d25",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "The Most Effective Ads of 2026, According to EDO",
-          "url": "https://www.adweek.com/brand-marketing/the-most-effective-ads-of-2026-according-to-edo/",
-          "postedAt": "2026-12-17T06:00:00.000Z"
-        },
-        {
-          "id": "om_9d5bef887b",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "Meta shares early holiday shopping data from Adobe Analytics",
-          "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/",
-          "postedAt": "2026-12-17T02:21:08.000Z"
-        },
-        {
-          "id": "om_68ec037d99",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Tinder CMO Unmatches With Dating App After 4 Years",
-          "url": "https://www.adweek.com/brand-marketing/tinder-cmo-unmatches-with-dating-app-after-4-years/",
-          "postedAt": "2026-12-16T18:20:24.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-18T05:18:13.851Z",
+      "lastUpdated": "2026-12-18T17:42:18.945Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
