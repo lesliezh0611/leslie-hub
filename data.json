@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-18T17:42:17.716Z",
+      "lastUpdated": "2026-12-19T05:07:44.702Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -419,7 +419,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-18T17:42:18.277Z",
+      "lastUpdated": "2026-12-19T05:07:45.883Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "13 fresh updates from the last 21 days"
@@ -512,6 +512,38 @@
       },
       "articles": [
         {
+          "id": "om_3d1313dd7a",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "‘Riding shotgun’: NBCUniversal looks to give advertisers the chance to tag along with viral moments",
+          "url": "https://www.marketingbrew.com/stories/nbcuniversal-viral-moments-youtube-tiktok-contextual-targeting?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T22:53:52.000Z"
+        },
+        {
+          "id": "om_254f7ef8a9",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Punchlines, slide decks, human connection: What not to count on AI for, according to marketers",
+          "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T20:10:36.000Z"
+        },
+        {
+          "id": "om_8448c1a373",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Dynamic personalization and pressure-testing ideas: How AI was most useful to marketers in 2026",
+          "url": "https://www.marketingbrew.com/stories/ai-usefulness-to-marketers-in-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T20:10:23.000Z"
+        },
+        {
+          "id": "om_b1014ed521",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Coworking with Tiffany Lynch Kimicata",
+          "url": "https://www.marketingbrew.com/stories/coworking-with-tiffany-lynch-kimicata?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-18T19:02:18.000Z"
+        },
+        {
           "id": "om_dfbb7d58b6",
           "source": "Marketing Brew",
           "lang": "en",
@@ -568,6 +600,30 @@
           "postedAt": "2026-12-18T14:56:00.000Z"
         },
         {
+          "id": "om_3c8de24e07",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
+          "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
+          "postedAt": "2026-12-18T14:23:23.000Z"
+        },
+        {
+          "id": "om_f2cc91e9d5",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "30,000 Papa John’s Customers Sent In Pizza Pics. Here’s What the Brand Learned.",
+          "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
+          "postedAt": "2026-12-18T13:14:05.000Z"
+        },
+        {
+          "id": "om_3ff946b25a",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "This 72andSunny Offshoot Quietly Launched This Year. Now It’s Shooting for the Moon.",
+          "url": "https://www.adweek.com/agencies/this-72andsunny-offshoot-quietly-launched-this-year-now-its-shooting-for-the-moon/",
+          "postedAt": "2026-12-18T13:00:00.000Z"
+        },
+        {
           "id": "om_13efd73668",
           "source": "Adweek",
           "lang": "en",
@@ -614,66 +670,10 @@
           "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT",
           "url": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt/",
           "postedAt": "2026-12-18T06:00:00.000Z"
-        },
-        {
-          "id": "om_6a4244056f",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "EU Commission levies $2B fine against TikTok",
-          "url": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
-          "postedAt": "2026-12-17T23:13:24.000Z"
-        },
-        {
-          "id": "om_eb72398eab",
-          "source": "Social Media Today",
-          "lang": "en",
-          "title": "TikTok adds holiday personalization features",
-          "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-          "postedAt": "2026-12-17T23:05:27.000Z"
-        },
-        {
-          "id": "om_8141be73a5",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Some of the most popular sports posts of 2026",
-          "url": "https://www.marketingbrew.com/stories/most-popular-sports-posts-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-17T21:47:47.000Z"
-        },
-        {
-          "id": "om_50fd086858",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Fake content and ‘jumping on the brandwagon’: The most overhyped marketing strategies of 2026, according to executives",
-          "url": "https://www.marketingbrew.com/stories/overhyped-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-17T21:46:05.000Z"
-        },
-        {
-          "id": "om_744e94a5fd",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Talking to customers and embracing imperfection: The most overlooked marketing strategies of 2026, according to executives",
-          "url": "https://www.marketingbrew.com/stories/overlooked-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-17T21:30:47.000Z"
-        },
-        {
-          "id": "om_6ee19beacb",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "postedAt": "2026-12-17T20:58:38.000Z"
-        },
-        {
-          "id": "om_164789e5df",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "NRF: Super Saturday will set record-breaking numbers",
-          "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
-          "postedAt": "2026-12-17T17:16:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-18T17:42:18.945Z",
+      "lastUpdated": "2026-12-19T05:07:51.441Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
