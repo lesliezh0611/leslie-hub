@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-21T05:36:32.922Z",
+      "lastUpdated": "2026-12-21T21:02:18.831Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_df8f59160a",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "My honest Opus 5.6 and Sonnet 5.6 review",
+          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+          "postedAt": "2026-12-21T20:38:06.000Z"
+        },
         {
           "id": "en_pod_lex_fridman_podcast_81c2220d29",
           "source": "Lex Fridman Podcast",
@@ -355,14 +363,6 @@
           "postedAt": "2026-12-08T14:31:17.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_312a10508e",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "postedAt": "2026-12-07T16:01:47.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_2c804f5c54",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-21T05:36:33.824Z",
+      "lastUpdated": "2026-12-21T21:02:19.880Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -520,168 +520,168 @@
       },
       "articles": [
         {
-          "id": "om_90de506108",
-          "source": "Social Media Today",
+          "id": "om_bc8fe79b84",
+          "source": "The Verge",
           "lang": "en",
-          "title": "TikTok launches third season of In the Mix",
-          "url": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/",
-          "postedAt": "2026-12-20T22:07:23.000Z"
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "postedAt": "2026-12-21T20:30:30.000Z"
         },
         {
-          "id": "om_3d1313dd7a",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "‘Riding shotgun’: NBCUniversal looks to give advertisers the chance to tag along with viral moments",
-          "url": "https://www.marketingbrew.com/stories/nbcuniversal-viral-moments-youtube-tiktok-contextual-targeting?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T22:53:52.000Z"
-        },
-        {
-          "id": "om_254f7ef8a9",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Punchlines, slide decks, human connection: What not to count on AI for, according to marketers",
-          "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T20:10:36.000Z"
-        },
-        {
-          "id": "om_8448c1a373",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Dynamic personalization and pressure-testing ideas: How AI was most useful to marketers in 2026",
-          "url": "https://www.marketingbrew.com/stories/ai-usefulness-to-marketers-in-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T20:10:23.000Z"
-        },
-        {
-          "id": "om_b1014ed521",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Coworking with Tiffany Lynch Kimicata",
-          "url": "https://www.marketingbrew.com/stories/coworking-with-tiffany-lynch-kimicata?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T19:02:18.000Z"
-        },
-        {
-          "id": "om_dfbb7d58b6",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Marketing Brew’s most-read stories of 2026",
-          "url": "https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T17:21:47.000Z"
-        },
-        {
-          "id": "om_48567e3785",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Why 2026 was the year of the handmade ad",
-          "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T17:00:03.000Z"
-        },
-        {
-          "id": "om_8c324d0f23",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Where are the holiday mall shoppers?",
-          "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/",
-          "postedAt": "2026-12-18T16:59:00.000Z"
-        },
-        {
-          "id": "om_93dc877b65",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Our favorite (and least favorite) brand collaborations of 2026",
-          "url": "https://www.marketingbrew.com/stories/our-favorite-and-least-favorite-brand-collaborations-of-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T16:43:43.000Z"
-        },
-        {
-          "id": "om_dd520329fc",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
-          "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/",
-          "postedAt": "2026-12-18T15:21:00.000Z"
-        },
-        {
-          "id": "om_f392270a94",
+          "id": "om_6634335990",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
-          "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
-          "postedAt": "2026-12-18T15:00:00.000Z"
+          "title": "Sam’s Club rolls out new ad options as e-commerce surges",
+          "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
+          "postedAt": "2026-12-21T19:48:00.000Z"
         },
         {
-          "id": "om_7b156f6b29",
+          "id": "om_4dce8bfc1b",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Skechers builds out running program, signs 9 athletes",
+          "url": "https://www.retaildive.com/news/skechers-signs-9-athletes-aero-running/886440/",
+          "postedAt": "2026-12-21T17:11:00.000Z"
+        },
+        {
+          "id": "om_baed324853",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Ikea to open up to 300 small-format stores within 2 years",
+          "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/",
+          "postedAt": "2026-12-21T17:02:00.000Z"
+        },
+        {
+          "id": "om_e2df2de6a0",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Walmart touts last-minute holiday delivery options",
+          "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/",
+          "postedAt": "2026-12-21T16:52:00.000Z"
+        },
+        {
+          "id": "om_16414c754e",
           "source": "Marketing Dive",
           "lang": "en",
-          "title": "Marketing salaries reflect AI premium: What the numbers say",
-          "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
-          "postedAt": "2026-12-18T14:56:00.000Z"
+          "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
+          "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
+          "postedAt": "2026-12-21T16:28:00.000Z"
         },
         {
-          "id": "om_3c8de24e07",
-          "source": "Adweek",
+          "id": "om_eb17c635d7",
+          "source": "Retail Dive",
           "lang": "en",
-          "title": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
-          "url": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/",
-          "postedAt": "2026-12-18T14:23:23.000Z"
+          "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+          "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/",
+          "postedAt": "2026-12-21T16:27:00.000Z"
         },
         {
-          "id": "om_f2cc91e9d5",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "30,000 Papa John’s Customers Sent In Pizza Pics. Here’s What the Brand Learned.",
-          "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/",
-          "postedAt": "2026-12-18T13:14:05.000Z"
-        },
-        {
-          "id": "om_3ff946b25a",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "This 72andSunny Offshoot Quietly Launched This Year. Now It’s Shooting for the Moon.",
-          "url": "https://www.adweek.com/agencies/this-72andsunny-offshoot-quietly-launched-this-year-now-its-shooting-for-the-moon/",
-          "postedAt": "2026-12-18T13:00:00.000Z"
-        },
-        {
-          "id": "om_13efd73668",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
-          "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
-          "postedAt": "2026-12-18T12:00:11.000Z"
-        },
-        {
-          "id": "om_0b4089596a",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "AI Is the New Holiday Tastemaker",
-          "url": "https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/",
-          "postedAt": "2026-12-18T11:14:21.000Z"
-        },
-        {
-          "id": "om_e1d5d374de",
+          "id": "om_667eee5818",
           "source": "Marketing Brew",
           "lang": "en",
-          "title": "The social marketing trends that took over our feeds in 2026",
-          "url": "https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-18T10:00:00.000Z"
+          "title": "Why CVS started to embrace its much-memed receipt",
+          "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-21T15:57:18.000Z"
         },
         {
-          "id": "om_a6e098fc42",
-          "source": "Adweek",
+          "id": "om_6b6ccdb508",
+          "source": "Marketing Dive",
           "lang": "en",
-          "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
-          "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/",
-          "postedAt": "2026-12-18T06:52:29.000Z"
+          "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
+          "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
+          "postedAt": "2026-12-21T15:04:00.000Z"
         },
         {
-          "id": "om_f5f4fb2de1",
+          "id": "om_5d5f354125",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Helly Hansen to close Washington distribution center",
+          "url": "https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076/",
+          "postedAt": "2026-12-21T14:57:00.000Z"
+        },
+        {
+          "id": "om_c304cf275c",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+          "postedAt": "2026-12-21T14:56:40.000Z"
+        },
+        {
+          "id": "om_c512d835bc",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Nike slashes brand marketing investment, shifts spend to local level",
+          "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
+          "postedAt": "2026-12-21T14:21:57.000Z"
+        },
+        {
+          "id": "om_5663561fc0",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
+          "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
+          "postedAt": "2026-12-21T13:29:49.000Z"
+        },
+        {
+          "id": "om_0d8dc8b340",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+          "url": "https://www.marketingdive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/876888/",
+          "postedAt": "2026-12-21T13:00:00.000Z"
+        },
+        {
+          "id": "om_c6fcea9d1d",
           "source": "Adweek",
           "lang": "en",
-          "title": "7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026",
-          "url": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
-          "postedAt": "2026-12-18T06:00:00.000Z"
+          "title": "CNN Underscored Receives Early Present During Holiday Season",
+          "url": "https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/",
+          "postedAt": "2026-12-21T12:09:30.000Z"
+        },
+        {
+          "id": "om_dd51d944db",
+          "source": "Wired",
+          "lang": "en",
+          "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+          "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+          "postedAt": "2026-12-21T12:00:00.000Z"
+        },
+        {
+          "id": "om_6dff9d9d4c",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Dentsu Lays Off More Than 200 Employees in the Americas",
+          "url": "https://www.adweek.com/agencies/dentsu-lays-off-more-than-200-employees-in-the-americas/",
+          "postedAt": "2026-12-21T11:30:57.000Z"
+        },
+        {
+          "id": "om_72385f2712",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Amazon Brings Alexa for Shopping to Instinct",
+          "url": "https://www.adweek.com/commerce/amazon-brings-alexa-for-shopping-to-instinct/",
+          "postedAt": "2026-12-21T11:29:04.000Z"
+        },
+        {
+          "id": "om_658acd41a9",
+          "source": "Wired",
+          "lang": "en",
+          "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+          "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+          "postedAt": "2026-12-21T11:00:00.000Z"
+        },
+        {
+          "id": "om_28f99819a3",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "How does a holiday ad referencing an old show or movie actually come together?",
+          "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-21T10:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-21T05:36:41.027Z",
+      "lastUpdated": "2026-12-21T21:02:21.004Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
