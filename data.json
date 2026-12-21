@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-20T17:19:00.448Z",
+      "lastUpdated": "2026-12-21T05:36:32.922Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lex_fridman_podcast_81c2220d29",
+          "source": "Lex Fridman Podcast",
+          "platform": "podcast",
+          "topic": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+          "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+          "postedAt": "2026-12-20T22:41:25.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_809cf9ad5c",
           "source": "Lenny's Podcast",
@@ -419,10 +427,10 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-20T17:19:01.065Z",
+      "lastUpdated": "2026-12-21T05:36:33.824Z",
       "targetItems": 20,
       "freshnessDays": 21,
-      "freshCountLabel": "13 fresh updates from the last 21 days"
+      "freshCountLabel": "14 fresh updates from the last 21 days"
     },
     "overseaMarketing": {
       "title": "Oversea Marketing",
@@ -511,6 +519,14 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_90de506108",
+          "source": "Social Media Today",
+          "lang": "en",
+          "title": "TikTok launches third season of In the Mix",
+          "url": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/",
+          "postedAt": "2026-12-20T22:07:23.000Z"
+        },
         {
           "id": "om_3d1313dd7a",
           "source": "Marketing Brew",
@@ -662,18 +678,10 @@
           "title": "7 Agency Holiday Cards That Pay It Forward and Poke Fun at Adland in 2026",
           "url": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
           "postedAt": "2026-12-18T06:00:00.000Z"
-        },
-        {
-          "id": "om_f25146e7e1",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT",
-          "url": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt/",
-          "postedAt": "2026-12-18T06:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-20T17:19:01.877Z",
+      "lastUpdated": "2026-12-21T05:36:41.027Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
