@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-22T06:41:21.127Z",
+      "lastUpdated": "2026-12-22T19:17:28.070Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,14 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_7ee6c19090",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "postedAt": "2026-12-22T13:31:57.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_c942bab67f",
           "source": "Lenny's Podcast",
@@ -355,14 +363,6 @@
           "postedAt": "2026-12-11T19:15:38.000Z"
         },
         {
-          "id": "en_pod_lenny_s_podcast_ac11a85276",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "postedAt": "2026-12-09T13:02:44.000Z"
-        },
-        {
           "id": "en_pod_the_knowledge_project_2c804f5c54",
           "source": "The Knowledge Project",
           "platform": "podcast",
@@ -427,7 +427,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-22T06:41:22.104Z",
+      "lastUpdated": "2026-12-22T19:17:28.803Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "14 fresh updates from the last 21 days"
@@ -520,12 +520,116 @@
       },
       "articles": [
         {
-          "id": "om_bc8fe79b84",
-          "source": "The Verge",
+          "id": "om_9085bec2ae",
+          "source": "TechCrunch",
           "lang": "en",
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "postedAt": "2026-12-21T20:30:30.000Z"
+          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+          "postedAt": "2026-12-22T17:21:13.000Z"
+        },
+        {
+          "id": "om_e297125c7e",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Amazon finds an outside shopping bot it can live with",
+          "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+          "postedAt": "2026-12-22T17:08:00.000Z"
+        },
+        {
+          "id": "om_34f5e85ba3",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+          "url": "https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572/",
+          "postedAt": "2026-12-22T16:55:00.000Z"
+        },
+        {
+          "id": "om_50e67814cf",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
+          "url": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
+          "postedAt": "2026-12-22T14:31:00.000Z"
+        },
+        {
+          "id": "om_eca9144551",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The Commerce Media M&A Deals To Watch in 2027",
+          "url": "https://www.adweek.com/commerce/the-commerce-media-ma-deals-to-watch-in-2027/",
+          "postedAt": "2026-12-22T14:00:00.000Z"
+        },
+        {
+          "id": "om_cd38e06948",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+          "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/",
+          "postedAt": "2026-12-22T14:00:00.000Z"
+        },
+        {
+          "id": "om_6bedee4775",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "4 shifts social-savvy brands are making in their marketing",
+          "url": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/",
+          "postedAt": "2026-12-22T13:00:00.000Z"
+        },
+        {
+          "id": "om_c0f3d53420",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "How P&G’s new brand operating system scales marketing with agentic AI",
+          "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+          "postedAt": "2026-12-22T13:00:00.000Z"
+        },
+        {
+          "id": "om_761cafb839",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Hershey’s Serves as Co-Marketing Partner for HBO’s Harry Potter Series",
+          "url": "https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/",
+          "postedAt": "2026-12-22T11:38:51.000Z"
+        },
+        {
+          "id": "om_1276c88183",
+          "source": "Wired",
+          "lang": "en",
+          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+          "postedAt": "2026-12-22T11:00:00.000Z"
+        },
+        {
+          "id": "om_889049f1b3",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Marketers, Synthetic Data Is Coming for More of Your Research",
+          "url": "https://www.adweek.com/brand-marketing/marketers-synthetic-data-is-coming-for-more-of-your-research/",
+          "postedAt": "2026-12-22T07:43:35.000Z"
+        },
+        {
+          "id": "om_d04cec63c4",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The 8 Creator Deals That Defined 2026",
+          "url": "https://www.adweek.com/media/creator-deals-defined-2026/",
+          "postedAt": "2026-12-22T06:00:00.000Z"
+        },
+        {
+          "id": "om_8d0d75b0c1",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "31 Big CMO Moves From 2026: Amex, OpenAI, McDonald’s, Unilever, and More",
+          "url": "https://www.adweek.com/brand-marketing/31-big-cmo-moves-from-2026-amex-openai-mcdonalds-unilever-and-more/",
+          "postedAt": "2026-12-22T06:00:00.000Z"
+        },
+        {
+          "id": "om_2ce81ff15e",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "The 6 Retail Media Trends That Shaped 2026",
+          "url": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
+          "postedAt": "2026-12-22T06:00:00.000Z"
         },
         {
           "id": "om_6634335990",
@@ -574,114 +678,10 @@
           "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
           "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
           "postedAt": "2026-12-21T16:28:00.000Z"
-        },
-        {
-          "id": "om_eb17c635d7",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
-          "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/",
-          "postedAt": "2026-12-21T16:27:00.000Z"
-        },
-        {
-          "id": "om_667eee5818",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Why CVS started to embrace its much-memed receipt",
-          "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-21T15:57:18.000Z"
-        },
-        {
-          "id": "om_6b6ccdb508",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
-          "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
-          "postedAt": "2026-12-21T15:04:00.000Z"
-        },
-        {
-          "id": "om_5d5f354125",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "Helly Hansen to close Washington distribution center",
-          "url": "https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076/",
-          "postedAt": "2026-12-21T14:57:00.000Z"
-        },
-        {
-          "id": "om_c304cf275c",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-          "postedAt": "2026-12-21T14:56:40.000Z"
-        },
-        {
-          "id": "om_c512d835bc",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Nike slashes brand marketing investment, shifts spend to local level",
-          "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
-          "postedAt": "2026-12-21T14:21:57.000Z"
-        },
-        {
-          "id": "om_5663561fc0",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
-          "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
-          "postedAt": "2026-12-21T13:29:49.000Z"
-        },
-        {
-          "id": "om_0d8dc8b340",
-          "source": "Marketing Dive",
-          "lang": "en",
-          "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
-          "url": "https://www.marketingdive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/876888/",
-          "postedAt": "2026-12-21T13:00:00.000Z"
-        },
-        {
-          "id": "om_c6fcea9d1d",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "CNN Underscored Receives Early Present During Holiday Season",
-          "url": "https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/",
-          "postedAt": "2026-12-21T12:09:30.000Z"
-        },
-        {
-          "id": "om_dd51d944db",
-          "source": "Wired",
-          "lang": "en",
-          "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-          "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-          "postedAt": "2026-12-21T12:00:00.000Z"
-        },
-        {
-          "id": "om_6dff9d9d4c",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Dentsu Lays Off More Than 200 Employees in the Americas",
-          "url": "https://www.adweek.com/agencies/dentsu-lays-off-more-than-200-employees-in-the-americas/",
-          "postedAt": "2026-12-21T11:30:57.000Z"
-        },
-        {
-          "id": "om_72385f2712",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Amazon Brings Alexa for Shopping to Instinct",
-          "url": "https://www.adweek.com/commerce/amazon-brings-alexa-for-shopping-to-instinct/",
-          "postedAt": "2026-12-21T11:29:04.000Z"
-        },
-        {
-          "id": "om_658acd41a9",
-          "source": "Wired",
-          "lang": "en",
-          "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-          "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
-          "postedAt": "2026-12-21T11:00:00.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-22T06:41:24.495Z",
+      "lastUpdated": "2026-12-22T19:17:29.848Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
