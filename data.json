@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-25T05:57:09.346Z",
+      "lastUpdated": "2026-12-25T18:42:02.781Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -411,7 +411,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-25T05:57:10.381Z",
+      "lastUpdated": "2026-12-25T18:42:03.621Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "12 fresh updates from the last 21 days"
@@ -503,6 +503,14 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_256ac72b69",
+          "source": "Wired",
+          "lang": "en",
+          "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+          "postedAt": "2026-12-25T11:00:00.000Z"
+        },
         {
           "id": "om_7d2d7bf046",
           "source": "TechCrunch",
@@ -632,14 +640,6 @@
           "postedAt": "2026-12-22T13:00:00.000Z"
         },
         {
-          "id": "om_761cafb839",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Hershey’s Serves as Co-Marketing Partner for HBO’s Harry Potter Series",
-          "url": "https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/",
-          "postedAt": "2026-12-22T11:38:51.000Z"
-        },
-        {
           "id": "om_1276c88183",
           "source": "Wired",
           "lang": "en",
@@ -665,7 +665,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-25T05:57:11.163Z",
+      "lastUpdated": "2026-12-25T18:42:04.392Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
