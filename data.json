@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-26T17:39:40.628Z",
+      "lastUpdated": "2026-12-27T05:41:21.064Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -411,7 +411,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-26T17:39:41.641Z",
+      "lastUpdated": "2026-12-27T05:41:22.034Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "12 fresh updates from the last 21 days"
@@ -504,6 +504,14 @@
       },
       "articles": [
         {
+          "id": "om_dd7a0d3371",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "It’s a tough time for influencers",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "postedAt": "2026-12-26T20:56:38.000Z"
+        },
+        {
           "id": "om_256ac72b69",
           "source": "Wired",
           "lang": "en",
@@ -566,14 +574,6 @@
           "title": "Bought or Earned? How Brands Got Into AI Answers in 2026",
           "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
           "postedAt": "2026-12-23T06:00:00.000Z"
-        },
-        {
-          "id": "om_9085bec2ae",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-          "postedAt": "2026-12-22T17:21:13.000Z"
         },
         {
           "id": "om_e297125c7e",
@@ -665,7 +665,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-26T17:39:45.525Z",
+      "lastUpdated": "2026-12-27T05:41:22.877Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
