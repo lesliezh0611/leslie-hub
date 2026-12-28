@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-28T06:24:12.632Z",
+      "lastUpdated": "2026-12-28T22:25:05.191Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -266,6 +266,22 @@
         }
       ],
       "podcasts": [
+        {
+          "id": "en_pod_lenny_s_podcast_0f6381c962",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "postedAt": "2026-12-28T16:01:03.000Z"
+        },
+        {
+          "id": "en_pod_lenny_s_podcast_47c0defb2d",
+          "source": "Lenny's Podcast",
+          "platform": "newsletter",
+          "topic": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "postedAt": "2026-12-28T13:02:52.000Z"
+        },
         {
           "id": "en_pod_lenny_s_podcast_f05b085d63",
           "source": "Lenny's Podcast",
@@ -345,22 +361,6 @@
           "topic": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
           "postedAt": "2026-12-14T16:01:57.000Z"
-        },
-        {
-          "id": "en_pod_lenny_s_podcast_f3b9150808",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "postedAt": "2026-12-13T13:31:59.000Z"
-        },
-        {
-          "id": "en_pod_lenny_s_podcast_336d91674d",
-          "source": "Lenny's Podcast",
-          "platform": "newsletter",
-          "topic": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "postedAt": "2026-12-12T16:54:41.000Z"
         }
       ],
       "books": [
@@ -411,7 +411,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-28T06:24:13.620Z",
+      "lastUpdated": "2026-12-28T22:25:06.390Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "12 fresh updates from the last 21 days"
@@ -504,6 +504,38 @@
       },
       "articles": [
         {
+          "id": "om_c84efd1753",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "Keep the Messy Middle Human ft. Ollie’s Allison Stadd",
+          "url": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/",
+          "postedAt": "2026-12-28T16:30:35.000Z"
+        },
+        {
+          "id": "om_00eef00390",
+          "source": "TechCrunch",
+          "lang": "en",
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "postedAt": "2026-12-28T16:00:00.000Z"
+        },
+        {
+          "id": "om_cf82c03ada",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "7 Agency Deals That Mattered in 2026",
+          "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/",
+          "postedAt": "2026-12-28T06:00:00.000Z"
+        },
+        {
+          "id": "om_5e5ae01144",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "How AI Agents Took Over Ad Buying and Shopping",
+          "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+          "postedAt": "2026-12-28T06:00:00.000Z"
+        },
+        {
           "id": "om_740459231b",
           "source": "TechCrunch",
           "lang": "en",
@@ -552,36 +584,12 @@
           "postedAt": "2026-12-23T14:00:00.000Z"
         },
         {
-          "id": "om_b573478d7e",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "2026 in Review: 5 Lessons From the World’s Leading CMOs",
-          "url": "https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/",
-          "postedAt": "2026-12-23T13:31:48.000Z"
-        },
-        {
           "id": "om_1d83fa6dd9",
           "source": "Marketing Dive",
           "lang": "en",
           "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
           "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
           "postedAt": "2026-12-23T13:00:00.000Z"
-        },
-        {
-          "id": "om_e48dbb1087",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "7 Moves That Shaped Agentic Shopping in 2026",
-          "url": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/",
-          "postedAt": "2026-12-23T06:00:00.000Z"
-        },
-        {
-          "id": "om_c9754485c8",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Bought or Earned? How Brands Got Into AI Answers in 2026",
-          "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
-          "postedAt": "2026-12-23T06:00:00.000Z"
         },
         {
           "id": "om_e297125c7e",
@@ -600,28 +608,12 @@
           "postedAt": "2026-12-22T16:55:00.000Z"
         },
         {
-          "id": "om_3857455ec5",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy",
-          "url": "https://www.adweek.com/brand-marketing/bridging-the-healthcare-marketing-divide-through-omnichannel-strategy/",
-          "postedAt": "2026-12-22T16:20:17.000Z"
-        },
-        {
           "id": "om_50e67814cf",
           "source": "Retail Dive",
           "lang": "en",
           "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
           "url": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
           "postedAt": "2026-12-22T14:31:00.000Z"
-        },
-        {
-          "id": "om_eca9144551",
-          "source": "Adweek",
-          "lang": "en",
-          "title": "The Commerce Media M&A Deals To Watch in 2027",
-          "url": "https://www.adweek.com/commerce/the-commerce-media-ma-deals-to-watch-in-2027/",
-          "postedAt": "2026-12-22T14:00:00.000Z"
         },
         {
           "id": "om_cd38e06948",
@@ -648,24 +640,32 @@
           "postedAt": "2026-12-22T13:00:00.000Z"
         },
         {
-          "id": "om_1276c88183",
-          "source": "Wired",
-          "lang": "en",
-          "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-          "postedAt": "2026-12-22T11:00:00.000Z"
-        },
-        {
           "id": "om_6634335990",
           "source": "Marketing Dive",
           "lang": "en",
           "title": "Sam’s Club rolls out new ad options as e-commerce surges",
           "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
           "postedAt": "2026-12-21T19:48:00.000Z"
+        },
+        {
+          "id": "om_16414c754e",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
+          "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
+          "postedAt": "2026-12-21T16:28:00.000Z"
+        },
+        {
+          "id": "om_667eee5818",
+          "source": "Marketing Brew",
+          "lang": "en",
+          "title": "Why CVS started to embrace its much-memed receipt",
+          "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes?utm_source=&utm_medium=syndication&utm_campaign=feed",
+          "postedAt": "2026-12-21T15:57:18.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-28T06:24:14.937Z",
+      "lastUpdated": "2026-12-28T22:26:10.400Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
