@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-29T07:02:20.821Z",
+      "lastUpdated": "2026-12-29T19:55:42.099Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -411,7 +411,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-29T07:02:21.817Z",
+      "lastUpdated": "2026-12-29T19:55:43.217Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "12 fresh updates from the last 21 days"
@@ -504,6 +504,30 @@
       },
       "articles": [
         {
+          "id": "om_83021f1dc0",
+          "source": "Marketing Dive",
+          "lang": "en",
+          "title": "Sweetgreen steps up customization with celeb-backed marketing",
+          "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+          "postedAt": "2026-12-29T14:00:00.000Z"
+        },
+        {
+          "id": "om_f48157847e",
+          "source": "Wired",
+          "lang": "en",
+          "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "postedAt": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "id": "om_956a3cc3db",
+          "source": "Adweek",
+          "lang": "en",
+          "title": "How Creators Became the Media Business in 2026",
+          "url": "https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/",
+          "postedAt": "2026-12-29T06:00:00.000Z"
+        },
+        {
           "id": "om_c84efd1753",
           "source": "Adweek",
           "lang": "en",
@@ -542,22 +566,6 @@
           "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
           "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
           "postedAt": "2026-12-27T17:18:49.000Z"
-        },
-        {
-          "id": "om_4a7cab9a2c",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-          "postedAt": "2026-12-27T16:00:00.000Z"
-        },
-        {
-          "id": "om_dd7a0d3371",
-          "source": "TechCrunch",
-          "lang": "en",
-          "title": "It’s a tough time for influencers",
-          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-          "postedAt": "2026-12-26T20:56:38.000Z"
         },
         {
           "id": "om_256ac72b69",
@@ -654,18 +662,10 @@
           "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
           "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
           "postedAt": "2026-12-21T16:28:00.000Z"
-        },
-        {
-          "id": "om_667eee5818",
-          "source": "Marketing Brew",
-          "lang": "en",
-          "title": "Why CVS started to embrace its much-memed receipt",
-          "url": "https://www.marketingbrew.com/stories/cvs-embracing-receipt-memes?utm_source=&utm_medium=syndication&utm_campaign=feed",
-          "postedAt": "2026-12-21T15:57:18.000Z"
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-29T07:02:26.758Z",
+      "lastUpdated": "2026-12-29T19:55:47.574Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
