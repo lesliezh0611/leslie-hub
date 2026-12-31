@@ -227,7 +227,7 @@
       ],
       "articles": [],
       "saved": [],
-      "lastUpdated": "2026-12-30T19:28:59.932Z",
+      "lastUpdated": "2026-12-31T06:15:38.955Z",
       "targetItems": 20,
       "freshnessDays": 30,
       "freshCountLabel": "0 fresh updates from the last 30 days"
@@ -411,7 +411,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-30T19:29:00.855Z",
+      "lastUpdated": "2026-12-31T06:15:40.038Z",
       "targetItems": 20,
       "freshnessDays": 21,
       "freshCountLabel": "12 fresh updates from the last 21 days"
@@ -503,6 +503,14 @@
         ]
       },
       "articles": [
+        {
+          "id": "om_97dd6d2d79",
+          "source": "Retail Dive",
+          "lang": "en",
+          "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+          "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/",
+          "postedAt": "2026-12-30T22:14:00.000Z"
+        },
         {
           "id": "om_7ec533cd73",
           "source": "Adweek",
@@ -608,14 +616,6 @@
           "postedAt": "2026-12-22T14:31:00.000Z"
         },
         {
-          "id": "om_cd38e06948",
-          "source": "Retail Dive",
-          "lang": "en",
-          "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
-          "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/",
-          "postedAt": "2026-12-22T14:00:00.000Z"
-        },
-        {
           "id": "om_c0f3d53420",
           "source": "Marketing Dive",
           "lang": "en",
@@ -665,7 +665,7 @@
         }
       ],
       "saved": [],
-      "lastUpdated": "2026-12-30T19:29:03.805Z",
+      "lastUpdated": "2026-12-31T06:15:41.978Z",
       "targetItems": 20,
       "freshnessDays": 14,
       "freshCountLabel": "20 fresh updates from the last 14 days"
